@@ -369,437 +369,269 @@
   ],
   "blogs": [
     {
+      "id": "5",
+      "slug": "precio-enfermera-domicilio-zaragoza",
+      "title": "¿Cuánto cuesta una enfermera a domicilio en Zaragoza?",
+      "description": "Tarifas orientativas de enfermería a domicilio, curas e inyectables en Zaragoza.",
+      "seoTitle": "¿Cuánto cuesta una enfermera a domicilio en Zaragoza?",
+      "seoDescription": "Tarifas orientativas de enfermería a domicilio, curas e inyectables en Zaragoza.",
+      "image": "https://static.wixstatic.com/media/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png/v1/fill/w_1000,h_563,al_c,q_90,usm_0.66_1.00_0.01/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png",
+      "publishedAt": "2026-11-30",
+      "author": "Laura Pueyo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "En Enfermera en tu casa, las visitas básicas parten de 38 € y los cuidados especializados de 50 €. El presupuesto depende del procedimiento y de las necesidades de cada paciente."
+        },
+        {
+          "type": "heading2",
+          "text": "Qué incluye cada tipo de visita"
+        },
+        {
+          "type": "paragraph",
+          "text": "Las curas sencillas y los inyectables prescritos se encuadran en las visitas básicas. Las heridas complejas y determinados cuidados de sondas u ostomías requieren valoración especializada. Las analíticas y pastilleros tienen precio a consultar."
+        },
+        {
+          "type": "heading2",
+          "text": "Visitas repetidas"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si necesitas varias visitas, consulta los bonos disponibles y confirma el precio total antes de contratar. Puedes consultar los [servicios de enfermería a domicilio](/enfermera-a-domicilio-zaragoza)."
+        },
+        {
+          "type": "cta",
+          "text": "Consultar disponibilidad por WhatsApp",
+          "url": "https://wa.me/34641635705",
+          "bgColor": "#4A5F62",
+          "textColor": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "slug": "analitica-sangre-casa-zaragoza",
+      "title": "Cómo solicitar una analítica de sangre a domicilio en Zaragoza",
+      "description": "Qué necesitas preparar para una extracción de sangre en casa y cómo consultar disponibilidad.",
+      "seoTitle": "Cómo solicitar una analítica de sangre a domicilio en Zaragoza",
+      "seoDescription": "Qué necesitas preparar para una extracción de sangre en casa y cómo consultar disponibilidad.",
+      "image": "/assets/sample.jpeg",
+      "publishedAt": "2026-11-30",
+      "author": "Laura Pueyo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Si tienes una analítica indicada y dificultades para desplazarte, puedes consultar la posibilidad de realizar la extracción en casa."
+        },
+        {
+          "type": "heading2",
+          "text": "Antes de reservar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ten a mano la petición de análisis y confirma con el laboratorio las condiciones de recogida, procesamiento y entrega de resultados. El ayuno depende de las pruebas solicitadas; no suspendas medicación por tu cuenta."
+        },
+        {
+          "type": "heading2",
+          "text": "Cómo solicitar una visita"
+        },
+        {
+          "type": "paragraph",
+          "text": "Indica la zona de Zaragoza, las pruebas solicitadas y el horario requerido. Confirmaremos la viabilidad y el presupuesto antes de la visita. Más información sobre [analíticas a domicilio](/analiticas-a-domicilio-zaragoza)."
+        },
+        {
+          "type": "cta",
+          "text": "Consultar disponibilidad por WhatsApp",
+          "url": "https://wa.me/34641635705",
+          "bgColor": "#4A5F62",
+          "textColor": "#FFFFFF"
+        }
+      ]
+    },
+    {
       "id": "1",
       "title": "Beneficios de la enfermería a domicilio en Zaragoza",
       "slug": "beneficios-de-la-enfermer-a-a-domicilio-en-zaragoza",
-      "description": "La atención médica en el hogar proporciona un enfoque más humano, personalizado y seguro para los pacientes en Zaragoza. Descubre cómo la enfermería a domicilio mejora la salud y calidad de vida de personas mayores y convalecientes.",
+      "description": "Cuándo solicitar cuidados de enfermería en casa y cómo organizar una visita en Zaragoza.",
       "image": "https://static.wixstatic.com/media/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png/v1/fill/w_1000,h_563,al_c,q_90,usm_0.66_1.00_0.01/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png",
       "publishedAt": "2026-02-10",
       "author": "Laura Pueyo",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "La atención médica ha evolucionado significativamente en las últimas décadas, y uno de los avances más destacados es la consolidación de la enfermería a domicilio. Este servicio no solo proporciona cuidados de salud profesionales, sino que aporta una calidez humana indispensable para la recuperación del paciente en Zaragoza."
+          "text": "Una visita de enfermería a domicilio puede evitar desplazamientos cuando el cuidado indicado puede realizarse con seguridad en casa. Es especialmente útil para personas con movilidad reducida o tras una intervención."
         },
         {
           "type": "heading2",
-          "text": "¿Qué es la enfermería a domicilio?"
+          "text": "Qué cuidados se pueden realizar"
         },
         {
           "type": "paragraph",
-          "text": "La enfermería a domicilio consiste en la prestación de servicios sanitarios directamente en el hogar del paciente. Abarca desde cuidados esenciales como la administración de inyectables o realización de analíticas de sangre, hasta tratamientos complejos de curas de heridas y acompañamiento de enfermos crónicos."
-        },
-        {
-          "type": "quote",
-          "text": "Recibir atención médica en el propio hogar reduce la ansiedad hospitalaria y acelera la recuperación de los pacientes.",
-          "bgColor": "#EFF6FF",
-          "borderColor": "#2563EB",
-          "textColor": "#1E40AF"
+          "text": "Ofrecemos [curas de heridas](/curas-a-domicilio-zaragoza), [inyecciones prescritas](/inyecciones-a-domicilio-zaragoza), [extracciones de sangre](/analiticas-a-domicilio-zaragoza) y otros cuidados previa valoración."
         },
         {
           "type": "heading2",
-          "text": "Principales ventajas de los cuidados en el hogar"
+          "text": "Cómo organizar la visita"
         },
         {
           "type": "paragraph",
-          "text": ":-Atención 100% personalizada-Entorno cómodo y familiar-Menor riesgo de infecciones hospitalarias-Flexibilidad horaria sin esperas-Apoyo constante a los familiares cuidadores"
-        },
-        {
-          "type": "heading2",
-          "text": "Atención individualizada y cercana"
+          "text": "Indica el motivo de consulta, la zona de Zaragoza y las instrucciones de alta o prescripción si procede. Confirmaremos disponibilidad y presupuesto antes de la visita."
         },
         {
           "type": "paragraph",
-          "text": "A diferencia de un entorno hospitalario donde el personal atiende a múltiples pacientes simultáneamente, la enfermera en casa se dedica en exclusiva a una persona. Esto permite detectar precozmente cualquier alteración en la salud y adaptar el tratamiento día a día."
-        },
-        {
-          "type": "heading2",
-          "text": "Servicios habituales de enfermería en casa en Zaragoza"
-        },
-        {
-          "type": "paragraph",
-          "text": "1. Curas de heridas complejas y úlceras por presión.\n2. Inyectables intramusculares, subcutáneos e intravenosos.\n3. Extracción de sangre para analíticas de laboratorio.\n4. Control diario de constantes vitales (tensión arterial, glucosa, saturación).\n5. Retirada de puntos de sutura o grapas quirúrgicas."
+          "text": "La atención domiciliaria no sustituye las urgencias ni el seguimiento médico indicado."
         },
         {
           "type": "cta",
-          "text": "Solicitar Consulta Sanitaria a Domicilio por WhatsApp",
+          "text": "Consultar disponibilidad por WhatsApp",
           "url": "https://wa.me/34641635705",
-          "bgColor": "#10B981",
+          "bgColor": "#4A5F62",
           "textColor": "#FFFFFF"
         }
-      ]
+      ],
+      "seoTitle": "Beneficios de la enfermería a domicilio en Zaragoza",
+      "seoDescription": "Cuándo solicitar cuidados de enfermería en casa y cómo organizar una visita en Zaragoza.",
+      "updatedAt": "2026-11-30"
     },
     {
       "id": "2",
-      "title": "Cuidado de salud en casa: Enfermera en Zaragoza",
+      "title": "Cómo organizar los cuidados después de una operación en Zaragoza",
       "slug": "cuidado-de-salud-en-casa-enfermera-en-zaragoza",
-      "description": "Guía esencial para elegir la mejor atención de enfermería a domicilio en Zaragoza. Cuidados posoperatorios, seguimiento de patologías crónicas y apoyo familiar integral.",
+      "description": "Qué preparar al volver del hospital y cuándo solicitar una visita de enfermería.",
       "image": "https://static.wixstatic.com/media/a3b5c9_a976ffa150364523af606e341e1352d8~mv2.png/v1/fill/w_1000,h_571,al_c,q_90,usm_0.66_1.00_0.01/a3b5c9_a976ffa150364523af606e341e1352d8~mv2.png",
       "publishedAt": "2026-02-10",
       "author": "Laura Pueyo",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "La atención de salud en el hogar se ha convertido en la solución idónea para familias en Zaragoza que buscan profesionalidad, comodidad y atención médica sin desplazamientos."
+          "text": "Antes del alta, confirma las instrucciones sobre la herida, medicación, movilidad y próximas revisiones. Conserva el informe de alta y los teléfonos de contacto del equipo quirúrgico."
         },
         {
           "type": "heading2",
-          "text": "La importancia de la atención sanitaria personalizada"
+          "text": "Qué puede hacer una enfermera en casa"
         },
         {
           "type": "paragraph",
-          "text": "El hogar ofrece un refugio de tranquilidad donde los tratamientos médicos se viven con menor angustia. La presencia de una enfermera titulada garantiza que los tratamientos se apliquen con máxima rigurosidad técnica."
+          "text": "Valorar la herida, realizar las curas indicadas y administrar [heparina prescrita](/heparina-a-domicilio-zaragoza). La retirada de suturas o grapas requiere valorar la herida y seguir las indicaciones del equipo responsable."
         },
         {
           "type": "heading2",
-          "text": "Servicios sanitarios destacados"
+          "text": "Cuándo pedir ayuda"
         },
         {
           "type": "paragraph",
-          "text": ":-Curas de quirúrgicas y quemaduras-Administración de fármacos prescritos-Monitoreo de azúcar en sangre e hipertensión-Educación sanitaria para el autocuidado"
+          "text": "Consulta sin demora si aparece fiebre, secreción purulenta, enrojecimiento progresivo o dolor creciente. Ante dificultad respiratoria intensa, dolor torácico o hemorragia importante llama al 112."
         },
         {
-          "type": "quote",
-          "text": "Un buen plan de cuidados en casa no solo sana el cuerpo, sino que brinda paz mental a toda la familia.",
-          "bgColor": "#F0FDF4",
-          "borderColor": "#10B981",
-          "textColor": "#065F46"
+          "type": "paragraph",
+          "text": "Consulta nuestros [cuidados postoperatorios en Zaragoza](/cuidados-postoperatorios-zaragoza)."
         },
         {
           "type": "cta",
-          "text": "Contactar con Enfermera Colegiada en Zaragoza",
+          "text": "Consultar disponibilidad por WhatsApp",
           "url": "https://wa.me/34641635705",
-          "bgColor": "#10B981",
+          "bgColor": "#4A5F62",
           "textColor": "#FFFFFF"
         }
-      ]
+      ],
+      "seoTitle": "Cómo organizar los cuidados después de una operación en Zaragoza",
+      "seoDescription": "Qué preparar al volver del hospital y cuándo solicitar una visita de enfermería.",
+      "updatedAt": "2026-11-30"
     },
     {
       "id": "3",
-      "title": "Enfermería personalizada en la comodidad de tu hogar",
+      "title": "Enfermera o cuidadora a domicilio: qué necesita tu familiar",
       "slug": "enfermer-a-personalizada-en-la-comodidad-de-tu-hogar",
-      "description": "La atención médica ha evolucionado significativamente en las últimas décadas, y uno de los cambios más notables es el aumento de la enfermería personalizada en el hogar. Este enfoque no solo mejora la calidad de vida de los pacientes, sino que también ofrece una alternativa viable a la atención hospitalaria tradicional.",
+      "description": "Diferencias entre cuidados sanitarios de enfermería y ayuda en las actividades cotidianas.",
       "image": "https://static.wixstatic.com/media/a3b5c9_cc9d80e8c34e4f9aad10b13d1adc0bd6~mv2.png/v1/fill/w_1000,h_563,al_c,q_90,usm_0.66_1.00_0.01/a3b5c9_cc9d80e8c34e4f9aad10b13d1adc0bd6~mv2.png",
       "publishedAt": "2026-02-10",
       "author": "Laura Pueyo",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "La atenci├│n m├⌐dica ha evolucionado significativamente en las ├║ltimas d├⌐cadas, y uno de los cambios m├ís notables es el aumento de la enfermer├¡a personalizada en el hogar. Este enfoque no solo mejora la calidad de vida de los pacientes, sino que tambi├⌐n ofrece una alternativa viable a la atenci├│n hospitalaria tradicional. En este art├¡culo, exploraremos c├│mo la enfermer├¡a personalizada puede transformar la experiencia de atenci├│n m├⌐dica en la comodidad de tu hogar."
+          "text": "Una enfermera y una cuidadora desempeñan funciones distintas y complementarias. La elección depende de las necesidades de la persona."
         },
         {
           "type": "heading2",
-          "text": "┬┐Qu├⌐ es la enfermer├¡a personalizada?"
+          "text": "Cuándo necesitas enfermería"
         },
         {
           "type": "paragraph",
-          "text": "La enfermer├¡a personalizada se refiere a un enfoque de atenci├│n que se adapta a las necesidades individuales de cada paciente. Esto implica no solo la administraci├│n de medicamentos y tratamientos, sino tambi├⌐n la consideraci├│n de factores emocionales, sociales y culturales que pueden influir en la salud del paciente. La enfermer├¡a personalizada busca:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Mejorar la calidad de vida: Al centrarse en las necesidades espec├¡ficas del paciente, se pueden abordar problemas que a menudo se pasan por alto en un entorno hospitalario."
-        },
-        {
-          "type": "paragraph",
-          "text": "Fomentar la independencia: Los enfermeros capacitados ayudan a los pacientes a mantener su autonom├¡a, lo que es especialmente importante para aquellos con enfermedades cr├│nicas."
-        },
-        {
-          "type": "paragraph",
-          "text": "Proporcionar apoyo emocional: La atenci├│n personalizada tambi├⌐n incluye el apoyo emocional, lo que puede ser crucial para la recuperaci├│n y el bienestar general."
+          "text": "Cuando se requieren cuidados sanitarios como valoración de heridas, administración de tratamientos prescritos, [cuidados de ostomías](/ostomias-a-domicilio-zaragoza) o [preparación de pastilleros](/pastilleros-a-domicilio-zaragoza) conforme a la pauta prescrita."
         },
         {
           "type": "heading2",
-          "text": "Beneficios de la enfermer├¡a en el hogar"
+          "text": "Cuándo necesitas ayuda cotidiana"
         },
         {
           "type": "paragraph",
-          "text": "La atenci├│n m├⌐dica en el hogar ofrece m├║ltiples beneficios tanto para los pacientes como para sus familias. Algunos de los m├ís destacados incluyen:"
-        },
-        {
-          "type": "heading2",
-          "text": "Comodidad y familiaridad"
+          "text": "El acompañamiento, la higiene y la ayuda con las actividades diarias pueden requerir una cuidadora. Una visita puntual de enfermería no equivale a vigilancia continua."
         },
         {
           "type": "paragraph",
-          "text": "Recibir atenci├│n m├⌐dica en casa permite a los pacientes estar en un entorno familiar, lo que puede reducir la ansiedad y el estr├⌐s asociados con las visitas al hospital. La comodidad del hogar puede facilitar una recuperaci├│n m├ís r├ípida y efectiva."
+          "text": "Consulta nuestro [servicio de enfermería a domicilio en Zaragoza](/enfermera-a-domicilio-zaragoza) para valorar qué atención podemos ofrecer."
         },
         {
-          "type": "heading2",
-          "text": "Atenci├│n individualizada"
-        },
-        {
-          "type": "paragraph",
-          "text": "Los enfermeros que brindan atenci├│n en el hogar pueden dedicar m├ís tiempo a cada paciente, lo que permite una atenci├│n m├ís individualizada. Esto significa que pueden observar de cerca los cambios en la salud del paciente y ajustar los tratamientos seg├║n sea necesario."
-        },
-        {
-          "type": "paragraph",
-          "text": "La atenci├│n m├⌐dica en el hogar puede ser m├ís econ├│mica que la atenci├│n hospitalaria. Al evitar estancias prolongadas en el hospital, los pacientes y sus familias pueden ahorrar en costos de atenci├│n m├⌐dica."
-        },
-        {
-          "type": "heading2",
-          "text": "Mejora de la comunicaci├│n"
-        },
-        {
-          "type": "paragraph",
-          "text": "La atenci├│n en el hogar facilita una mejor comunicaci├│n entre el paciente, la familia y el equipo de atenci├│n m├⌐dica. Esto puede llevar a una mayor satisfacci├│n del paciente y mejores resultados de salud."
-        },
-        {
-          "type": "heading2",
-          "text": "┬┐Qui├⌐n se beneficia de la enfermer├¡a personalizada en el hogar?"
-        },
-        {
-          "type": "paragraph",
-          "text": "La enfermer├¡a personalizada en el hogar es beneficiosa para una amplia variedad de pacientes, incluyendo:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Personas mayores: Muchos ancianos prefieren recibir atenci├│n en casa, donde se sienten m├ís c├│modos y seguros."
-        },
-        {
-          "type": "paragraph",
-          "text": "Pacientes con enfermedades cr├│nicas: Aquellos que padecen condiciones como diabetes, enfermedades card├¡acas o enfermedades respiratorias pueden beneficiarse de un seguimiento regular en casa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Pacientes en recuperaci├│n: Despu├⌐s de una cirug├¡a o enfermedad, la atenci├│n en el hogar puede facilitar una recuperaci├│n m├ís r├ípida y efectiva."
-        },
-        {
-          "type": "paragraph",
-          "text": "C├│mo funciona la enfermer├¡a personalizada en el hogar"
-        },
-        {
-          "type": "paragraph",
-          "text": "La enfermer├¡a personalizada en el hogar implica varios pasos clave:"
-        },
-        {
-          "type": "paragraph",
-          "text": "El proceso comienza con una evaluaci├│n exhaustiva del paciente. Esto incluye una revisi├│n de su historial m├⌐dico, una evaluaci├│n de sus necesidades actuales y la identificaci├│n de cualquier apoyo adicional que pueda ser necesario."
-        },
-        {
-          "type": "heading2",
-          "text": "Planificaci├│n del cuidado"
-        },
-        {
-          "type": "paragraph",
-          "text": "Una vez completada la evaluaci├│n, se desarrolla un plan de cuidado personalizado. Este plan puede incluir:"
-        },
-        {
-          "type": "heading2",
-          "text": "Administraci├│n de medicamentos"
-        },
-        {
-          "type": "heading2",
-          "text": "Terapias f├¡sicas o ocupacionales"
-        },
-        {
-          "type": "heading2",
-          "text": "Monitoreo de signos vitales"
-        },
-        {
-          "type": "heading2",
-          "text": "Apoyo emocional y psicol├│gico"
-        },
-        {
-          "type": "heading2",
-          "text": "Implementaci├│n del cuidado"
-        },
-        {
-          "type": "paragraph",
-          "text": "Los enfermeros capacitados implementan el plan de cuidado en el hogar del paciente. Esto puede incluir visitas regulares o atenci├│n continua, dependiendo de las necesidades del paciente."
-        },
-        {
-          "type": "paragraph",
-          "text": "La atenci├│n no termina con la implementaci├│n del plan. Los enfermeros realizan evaluaciones continuas para asegurarse de que el paciente est├⌐ progresando y que el plan de cuidado siga siendo adecuado."
-        },
-        {
-          "type": "heading2",
-          "text": "Ejemplos de servicios de enfermer├¡a personalizada"
-        },
-        {
-          "type": "paragraph",
-          "text": "Los servicios de enfermer├¡a personalizada pueden variar seg├║n las necesidades del paciente. Algunos ejemplos incluyen:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Cuidado postoperatorio: Los enfermeros pueden ayudar a los pacientes a recuperarse de cirug├¡as, asegur├índose de que sigan las instrucciones m├⌐dicas y administrando medicamentos seg├║n sea necesario."
-        },
-        {
-          "type": "paragraph",
-          "text": "Manejo de enfermedades cr├│nicas: Los enfermeros pueden educar a los pacientes sobre c├│mo manejar sus condiciones y ayudar a monitorear su salud."
-        },
-        {
-          "type": "paragraph",
-          "text": "Cuidado paliativo: Para aquellos con enfermedades terminales, la enfermer├¡a personalizada puede proporcionar apoyo emocional y f├¡sico tanto al paciente como a la familia."
-        },
-        {
-          "type": "paragraph",
-          "text": "La importancia de la tecnolog├¡a en la enfermer├¡a personalizada"
-        },
-        {
-          "type": "paragraph",
-          "text": "La tecnolog├¡a juega un papel crucial en la enfermer├¡a personalizada en el hogar. Algunas herramientas y tecnolog├¡as que est├ín mejorando la atenci├│n incluyen:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Telemedicina: Permite a los pacientes conectarse con sus m├⌐dicos y enfermeros a trav├⌐s de videoconferencias, lo que facilita el seguimiento y la atenci├│n sin necesidad de desplazamientos."
-        },
-        {
-          "type": "paragraph",
-          "text": "Dispositivos de monitoreo: Herramientas como monitores de presi├│n arterial y gluc├│metros permiten a los enfermeros realizar un seguimiento de la salud del paciente de manera m├ís efectiva."
-        },
-        {
-          "type": "paragraph",
-          "text": "Aplicaciones de salud: Muchas aplicaciones permiten a los pacientes llevar un registro de sus s├¡ntomas, medicamentos y citas, lo que facilita la comunicaci├│n con su equipo de atenci├│n m├⌐dica."
-        },
-        {
-          "type": "paragraph",
-          "text": "Desaf├¡os de la enfermer├¡a personalizada en el hogar"
-        },
-        {
-          "type": "paragraph",
-          "text": "A pesar de sus muchos beneficios, la enfermer├¡a personalizada en el hogar tambi├⌐n enfrenta desaf├¡os. Algunos de estos incluyen:"
-        },
-        {
-          "type": "paragraph",
-          "text": "No todos los pacientes tienen acceso a servicios de enfermer├¡a en el hogar, especialmente en ├íreas rurales o desatendidas. Esto puede limitar las opciones para aquellos que m├ís lo necesitan."
-        },
-        {
-          "type": "heading2",
-          "text": "Capacitaci├│n del personal"
-        },
-        {
-          "type": "paragraph",
-          "text": "Es fundamental que los enfermeros que brindan atenci├│n en el hogar est├⌐n adecuadamente capacitados. La falta de formaci├│n puede llevar a errores en la atenci├│n y afectar la calidad del servicio."
-        },
-        {
-          "type": "heading2",
-          "text": "Coordinaci├│n de la atenci├│n"
-        },
-        {
-          "type": "paragraph",
-          "text": "La atenci├│n personalizada requiere una buena coordinaci├│n entre diferentes proveedores de atenci├│n m├⌐dica. Sin una comunicaci├│n efectiva, los pacientes pueden experimentar interrupciones en su atenci├│n."
-        },
-        {
-          "type": "heading2",
-          "text": "Futuro de la enfermer├¡a personalizada en el hogar"
-        },
-        {
-          "type": "paragraph",
-          "text": "El futuro de la enfermer├¡a personalizada en el hogar parece prometedor. A medida que la tecnolog├¡a contin├║a avanzando y la demanda de atenci├│n en el hogar aumenta, es probable que veamos un crecimiento en este campo. Algunas tendencias a tener en cuenta incluyen:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Aumento de la telemedicina: La telemedicina seguir├í siendo una herramienta valiosa para facilitar la atenci├│n en el hogar."
-        },
-        {
-          "type": "paragraph",
-          "text": "Enfoque en la salud mental: A medida que se reconoce la importancia de la salud mental, es probable que se integren m├ís servicios de apoyo emocional en la atenci├│n personalizada."
-        },
-        {
-          "type": "paragraph",
-          "text": "Mayor personalizaci├│n: Con el avance de la tecnolog├¡a, ser├í posible ofrecer planes de atenci├│n a├║n m├ís personalizados, adaptados a las necesidades espec├¡ficas de cada paciente."
-        },
-        {
-          "type": "paragraph",
-          "text": "La enfermer├¡a personalizada en la comodidad de tu hogar representa una evoluci├│n significativa en la atenci├│n m├⌐dica. Al centrarse en las necesidades individuales de los pacientes, este enfoque no solo mejora la calidad de vida, sino que tambi├⌐n ofrece una alternativa viable a la atenci├│n hospitalaria tradicional. Con el avance de la tecnolog├¡a y un enfoque en la atenci├│n integral, el futuro de la enfermer├¡a en el hogar es brillante. Si t├║ o un ser querido est├íis considerando este tipo de atenci├│n, no dud├⌐is en investigar m├ís y explorar las opciones disponibles."
-        },
-        {
-          "type": "paragraph",
-          "text": "Zaragoza ┬á|┬á +34 641 635 705┬á |┬á info@enfermeraentucasa.es"
-        },
-        {
-          "type": "heading2",
-          "text": "┬⌐ 2026 Enfermera en tu casa"
+          "type": "cta",
+          "text": "Consultar disponibilidad por WhatsApp",
+          "url": "https://wa.me/34641635705",
+          "bgColor": "#4A5F62",
+          "textColor": "#FFFFFF"
         }
-      ]
+      ],
+      "seoTitle": "Enfermera o cuidadora a domicilio: qué necesita tu familiar",
+      "seoDescription": "Diferencias entre cuidados sanitarios de enfermería y ayuda en las actividades cotidianas.",
+      "updatedAt": "2026-11-30"
     },
     {
       "id": "4",
-      "title": "Primeros auxilios en casa: qué hacer ante emergencias",
+      "title": "Primeros auxilios en casa: cuándo llamar al 112",
       "slug": "primeros-auxilios-en-casa-qu-hacer-ante-emergencias",
-      "description": "Guía práctica de primeros auxilios domésticos: cómo actuar ante caídas, quemaduras, cortes, atragantamientos y pérdidas de conocimiento en el hogar.",
+      "description": "Cómo reconocer una emergencia doméstica y solicitar ayuda sin retrasar la atención urgente.",
       "image": "https://static.wixstatic.com/media/a3b5c9_df813b74a9fa4edb825941acd3e1c587~mv2.jpeg/v1/fill/w_1000,h_667,al_c,q_85,usm_0.66_1.00_0.01/a3b5c9_df813b74a9fa4edb825941acd3e1c587~mv2.jpeg",
       "publishedAt": "2026-02-10",
       "author": "Laura Pueyo",
       "blocks": [
         {
           "type": "paragraph",
-          "text": "En cualquier hogar pueden ocurrir accidentes inesperados: una caída, una quemadura o un atragantamiento. Saber cómo actuar en esos primeros minutos es fundamental para evitar complicaciones. En esta guía te explicamos de forma clara y práctica cómo actuar ante las emergencias más comunes en casa, especialmente en personas mayores."
+          "text": "Ante un accidente doméstico, comprueba que el entorno es seguro. Si existe peligro vital, llama al 112 y sigue las instrucciones del operador."
         },
         {
           "type": "heading2",
-          "text": "Accidentes domésticos más frecuentes"
+          "text": "Pérdida de conocimiento o dificultad respiratoria"
         },
         {
           "type": "paragraph",
-          "text": "Los accidentes en casa son muy habituales, sobre todo en personas mayores. :-Caídas y contusiones-Heridas y cortes-Quemaduras por líquidos calientes o fuego-Atragantamientos-Pérdida de conocimiento o lipotimias"
-        },
-        {
-          "type": "quote",
-          "text": "Actuar con calma y seguir los pasos adecuados en los primeros 5 minutos puede salvar vidas.",
-          "bgColor": "#EFF6FF",
-          "borderColor": "#2563EB",
-          "textColor": "#1E40AF"
+          "text": "Si una persona no responde y no respira normalmente, llama al 112, activa el altavoz y sigue las instrucciones para iniciar la reanimación. Solicita un desfibrilador si hay uno disponible."
         },
         {
           "type": "heading2",
-          "text": "🩹 Qué hacer ante una herida doméstica"
+          "text": "Caídas, heridas y quemaduras"
         },
         {
           "type": "paragraph",
-          "text": "1. Lávate bien las manos con agua y jabón.\n2. Limpia la herida suavemente con suero fisiológico o agua limpia.\n3. Aplica antiséptico transparente (clorhexidina).\n4. Cubre con un apósito o gasa estéril."
-        },
-        {
-          "type": "quote",
-          "text": "⚠️ Evita usar alcohol directamente en heridas abiertas ya que quema los tejidos y retrasa la curación.",
-          "bgColor": "#FEF2F2",
-          "borderColor": "#EF4444",
-          "textColor": "#991B1B"
+          "text": "No movilices innecesariamente a una persona con sospecha de lesión grave. Ante una hemorragia importante aplica presión directa con un paño limpio y llama al 112. En una quemadura térmica, enfría con agua corriente fresca durante 20 minutos, sin hielo ni remedios caseros, evitando enfriar al resto del cuerpo."
         },
         {
           "type": "heading2",
-          "text": "🔥 Qué hacer ante una quemadura"
+          "text": "Atragantamiento"
         },
         {
           "type": "paragraph",
-          "text": "1. Enfría la zona afectada con agua corriente durante 10 a 15 minutos.\n2. No apliques remedios caseros como pasta de dientes, aceite o mantequilla.\n3. Cubre con una gasa estéril sin comprimir.\n4. Consulta con personal sanitario si salen ampollas o el dolor es intenso."
+          "text": "Si la tos es eficaz, anima a seguir tosiendo. Si no puede respirar o hablar, solicita ayuda urgente y sigue las instrucciones del 112. Las maniobras varían según la edad y circunstancias."
         },
         {
           "type": "heading2",
-          "text": "🚶 Qué hacer ante una caída de una persona mayor"
+          "text": "Formación y fuentes"
         },
         {
           "type": "paragraph",
-          "text": "1. No levantes a la persona de inmediato.\n2. Pregúntale dónde le duele y evalúa su respuesta.\n3. Observa si puede mover brazos y piernas.\n4. Si no hay dolor agudo ni deformidad, ayúdala a reincorporarse despacio."
-        },
-        {
-          "type": "paragraph",
-          "text": "⚠️ Acude a Urgencias o llama al 112 si hay golpe en la cabeza, mareo o imposibilidad de mover un miembro."
-        },
-        {
-          "type": "heading2",
-          "text": "🍽️ Qué hacer ante un atragantamiento"
-        },
-        {
-          "type": "paragraph",
-          "text": "- Si la persona tose: anímala a seguir tosiendo con fuerza.\n- Si no puede respirar ni emitir voz: da 5 golpes secos en la espalda entre los escápulas.\n- Si persiste la obstrucción: realiza la maniobra de Heimlich en el abdomen."
-        },
-        {
-          "type": "heading2",
-          "text": "❤️ Cómo prevenir accidentes en el hogar"
-        },
-        {
-          "type": "paragraph",
-          "text": ":-Mantener pasillos y baños muy bien iluminados-Fijar o retirar alfombras resbaladizas-Usar calzado cerrado con suela antideslizante-Contar con un botiquín de primeros auxilios actualizado"
-        },
-        {
-          "type": "cta",
-          "text": "Solicitar Asistencia o Valoración a Domicilio",
-          "url": "https://wa.me/34641635705",
-          "bgColor": "#10B981",
-          "textColor": "#FFFFFF"
+          "text": "Consulta las recomendaciones del [Consejo Europeo de Resucitación](https://www.erc.edu/) y del [Gobierno de Aragón](https://www.aragon.es/). Una visita programada de enfermería no sustituye la asistencia de emergencias."
         }
-      ]
+      ],
+      "seoTitle": "Primeros auxilios en casa: cuándo llamar al 112",
+      "seoDescription": "Cómo reconocer una emergencia doméstica y solicitar ayuda sin retrasar la atención urgente.",
+      "updatedAt": "2026-11-30"
     }
   ],
   "faq": [
