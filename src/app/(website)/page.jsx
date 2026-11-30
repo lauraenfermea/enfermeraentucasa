@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import { services } from '../../lib/local-services';
 import { draftMode } from 'next/headers';
 import fs from 'fs';
 import path from 'path';
@@ -129,8 +131,8 @@ export default async function Home() {
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
       "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "00:00",
-      "closes": "23:59"
+      "opens": "08:00",
+      "closes": "22:00"
     },
     "knowsAbout": [
       "Enfermería a domicilio",
@@ -167,6 +169,7 @@ export default async function Home() {
         <PageBuilder blocks={[heroBlock]} />
         <FeaturesBand items={siteContent?.homePage?.featuresBand} />
         <PageBuilder blocks={rest} />
+        <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>
         <MapSection {...(siteContent?.homePage?.mapSection || {})} />
       </>
     );
@@ -189,6 +192,7 @@ export default async function Home() {
         <PageBuilder blocks={[heroBlock]} />
         <FeaturesBand items={siteContent?.homePage?.featuresBand} />
         <PageBuilder blocks={afterHero} />
+        <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>
         <MapSection {...(siteContent?.homePage?.mapSection || {})} />
       </>
     );
@@ -199,7 +203,8 @@ export default async function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <PageBuilder blocks={allBlocks} />
       <FeaturesBand items={siteContent?.homePage?.featuresBand} />
-      <MapSection {...(siteContent?.homePage?.mapSection || {})} />
+      <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>
+        <MapSection {...(siteContent?.homePage?.mapSection || {})} />
     </>
   );
 }

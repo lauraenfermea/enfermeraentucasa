@@ -1,3 +1,5 @@
+import LocalServicePage, { serviceMetadata } from '../../components/LocalServicePage';
+import { services } from '../../lib/local-services';
 import { draftMode } from 'next/headers';
 import { getClient, client } from '../../sanity/client';
 import PageBuilder from '../../components/PageBuilder';
@@ -21,6 +23,7 @@ function getSiteContent() {
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
+  if (services.some(s => s.slug === slug)) return serviceMetadata({params: {service: slug}});
   const siteContent = getSiteContent();
   const customPage = siteContent?.customPages?.find((p) => p.slug === slug);
 
@@ -54,12 +57,12 @@ export async function generateMetadata({ params }) {
 export async function generateStaticParams() {
   const siteContent = getSiteContent();
   const customPages = siteContent?.customPages || [];
-  const localSlugs = customPages.map((p) => ({ slug: p.slug }));
+  const localSlugs = [...customPages.map(p => p.slug), ...services.map(s => s.slug)].map(slug => ({slug}));
 
   try {
     const pages = await client.fetch(`*[_type == "page" && defined(slug.current)]{ "slug": slug.current }`);
     const sanitySlugs = pages.map((page) => ({ slug: page.slug }));
-    return [...localSlugs, ...sanitySlugs];
+    return [...new Set([...localSlugs, ...sanitySlugs].map(p => p.slug))].map(slug => ({slug}));
   } catch {
     return localSlugs;
   }
@@ -67,6 +70,7 @@ export async function generateStaticParams() {
 
 export default async function DynamicPage({ params }) {
   const { slug } = await params;
+  if (services.some(s => s.slug === slug)) return <LocalServicePage params={{service: slug}} />;
   const siteContent = getSiteContent();
   const localPage = siteContent?.customPages?.find((p) => p.slug === slug);
 
