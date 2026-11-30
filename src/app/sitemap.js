@@ -1,3 +1,4 @@
+import { services } from '../lib/local-services';
 import fs from 'fs';
 import path from 'path';
 
@@ -47,5 +48,6 @@ export default async function sitemap() {
       priority: 0.7,
     }));
 
-  return [...staticRoutes, ...blogRoutes];
+  const serviceRoutes = services.map(({slug}) => ({url: `${baseUrl}/${slug}`}));
+  return [...staticRoutes, ...blogRoutes, ...serviceRoutes];
 }
