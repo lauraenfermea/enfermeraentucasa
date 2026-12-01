@@ -156,7 +156,7 @@ export default async function BlogPostPage({ params }) {
     description: post.seoDescription || post.description || '',
     image: imgUrl || '',
     datePublished: post.publishedAt || '',
-    dateModified: post.publishedAt || '',
+    dateModified: post.updatedAt || post.publishedAt || '',
     author: {
       '@type': 'Person',
       name: post.author || 'Laura Pueyo',
@@ -174,7 +174,7 @@ export default async function BlogPostPage({ params }) {
   };
 
   return (
-    <main style={{ backgroundColor: '#F8FAFC', minHeight: '100vh' }}>
+    <main style={{ backgroundColor: '#F8FBF8', minHeight: '100vh' }}>
       {/* JSON-LD Schema for Rich Results */}
       <script
         type="application/ld+json"
@@ -182,7 +182,7 @@ export default async function BlogPostPage({ params }) {
       />
       {/* Top Header Hero Banner */}
       <section style={{
-        background: 'linear-gradient(135deg, #0F172A 0%, #0D5C63 60%, #1E3A8A 100%)',
+        background: 'linear-gradient(135deg, #2C3E40 0%, #628385 60%, #4A5F62 100%)',
         padding: '5.5rem 1rem 4.5rem',
         color: 'white',
         position: 'relative',
@@ -211,7 +211,7 @@ export default async function BlogPostPage({ params }) {
                 gap: '0.5rem',
                 backgroundColor: 'rgba(255, 255, 255, 0.12)',
                 backdropFilter: 'blur(10px)',
-                color: '#E2E8F0',
+                color: '#E3EBE4',
                 padding: '0.5rem 1.25rem',
                 borderRadius: '9999px',
                 fontSize: '0.9rem',
@@ -226,7 +226,7 @@ export default async function BlogPostPage({ params }) {
 
             <span style={{
               backgroundColor: 'rgba(16, 185, 129, 0.25)',
-              color: '#34D399',
+              color: '#E3EBE4',
               padding: '0.4rem 1rem',
               borderRadius: '9999px',
               fontSize: '0.85rem',
@@ -279,7 +279,7 @@ export default async function BlogPostPage({ params }) {
                 width: '44px',
                 height: '44px',
                 borderRadius: '50%',
-                backgroundColor: '#10B981',
+                backgroundColor: '#4A5F62',
                 color: 'white',
                 display: 'flex',
                 alignItems: 'center',
@@ -351,10 +351,10 @@ export default async function BlogPostPage({ params }) {
           backgroundColor: '#FFFFFF',
           borderRadius: '24px',
           boxShadow: '0 20px 40px -15px rgba(15, 23, 42, 0.06)',
-          border: '1px solid #E2E8F0',
+          border: '1px solid #E3EBE4',
           overflow: 'hidden',
         }}>
-          <div style={{ padding: 'clamp(2rem, 5vw, 4rem)' }}>
+          <div style={{ padding: 'clamp(1rem, 5vw, 4rem)' }}>
             {/* Render Content Blocks using Smart Renderer */}
             <SmartContentRenderer blocks={post.blocks} fallbackContent={post.content} />
 
@@ -362,9 +362,9 @@ export default async function BlogPostPage({ params }) {
             <div style={{
               marginTop: '4rem',
               padding: '2.5rem 2rem',
-              backgroundColor: '#F0FDF4',
+              backgroundColor: '#E3EBE4',
               borderRadius: '20px',
-              border: '1px solid #BBF7D0',
+              border: '1px solid #CBD9CE',
               display: 'flex',
               flexDirection: 'row',
               alignItems: 'center',
@@ -375,7 +375,7 @@ export default async function BlogPostPage({ params }) {
                 width: '64px',
                 height: '64px',
                 borderRadius: '50%',
-                backgroundColor: '#10B981',
+                backgroundColor: '#4A5F62',
                 color: 'white',
                 display: 'flex',
                 alignItems: 'center',
@@ -386,12 +386,12 @@ export default async function BlogPostPage({ params }) {
               }}>
                 👩‍⚕️
               </div>
-              <div style={{ flex: 1, minWidth: '240px' }}>
-                <h4 style={{ margin: '0 0 0.4rem', fontSize: '1.25rem', fontWeight: '800', color: '#065F46' }}>
+              <div style={{ flex: 1, minWidth: 'min(100%, 240px)' }}>
+                <h4 style={{ margin: '0 0 0.4rem', fontSize: '1.25rem', fontWeight: '800', color: '#2C3E40' }}>
                   ¿Necesitas atención de enfermería a domicilio en Zaragoza?
                 </h4>
-                <p style={{ margin: 0, fontSize: '0.98rem', color: '#166534', lineHeight: 1.5 }}>
-                  Ofrecemos atención médica personalizada en tu hogar sin esperas ni desplazamientos. Curas, inyectables, analíticas y seguimiento continuado.
+                <p style={{ margin: 0, fontSize: '0.98rem', color: '#4A5F62', lineHeight: 1.5 }}>
+                  Ofrecemos cuidados de enfermería en tu hogar, previa cita y según disponibilidad. Curas, inyectables y analíticas.
                 </p>
               </div>
               <a
@@ -403,7 +403,7 @@ export default async function BlogPostPage({ params }) {
                   alignItems: 'center',
                   gap: '0.6rem',
                   padding: '0.9rem 1.8rem',
-                  backgroundColor: '#10B981',
+                  backgroundColor: '#4A5F62',
                   color: 'white',
                   fontWeight: '800',
                   borderRadius: '9999px',
@@ -420,11 +420,11 @@ export default async function BlogPostPage({ params }) {
             {/* Next / Previous Post Navigation */}
             <div style={{
               display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
               gap: '1.5rem',
               marginTop: '3.5rem',
               paddingTop: '2.5rem',
-              borderTop: '1px solid #E2E8F0',
+              borderTop: '1px solid #E3EBE4',
             }}>
               {prevPost ? (
                 <Link
@@ -432,8 +432,8 @@ export default async function BlogPostPage({ params }) {
                   style={{
                     padding: '1.25rem 1.5rem',
                     borderRadius: '16px',
-                    border: '1px solid #E2E8F0',
-                    backgroundColor: '#F8FAFC',
+                    border: '1px solid #E3EBE4',
+                    backgroundColor: '#F8FBF8',
                     textDecoration: 'none',
                     color: 'inherit',
                     display: 'block',
@@ -443,7 +443,7 @@ export default async function BlogPostPage({ params }) {
                   <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#64748B', display: 'block', marginBottom: '0.4rem', textTransform: 'uppercase' }}>
                     ← Artículo Anterior
                   </span>
-                  <strong style={{ fontSize: '1.05rem', color: '#0F172A', lineHeight: 1.4, display: 'block' }}>
+                  <strong style={{ fontSize: '1.05rem', color: '#2C3E40', lineHeight: 1.4, display: 'block' }}>
                     {prevPost.title}
                   </strong>
                 </Link>
@@ -455,8 +455,8 @@ export default async function BlogPostPage({ params }) {
                   style={{
                     padding: '1.25rem 1.5rem',
                     borderRadius: '16px',
-                    border: '1px solid #E2E8F0',
-                    backgroundColor: '#F8FAFC',
+                    border: '1px solid #E3EBE4',
+                    backgroundColor: '#F8FBF8',
                     textDecoration: 'none',
                     color: 'inherit',
                     display: 'block',
@@ -467,7 +467,7 @@ export default async function BlogPostPage({ params }) {
                   <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#64748B', display: 'block', marginBottom: '0.4rem', textTransform: 'uppercase' }}>
                     Siguiente Artículo →
                   </span>
-                  <strong style={{ fontSize: '1.05rem', color: '#0F172A', lineHeight: 1.4, display: 'block' }}>
+                  <strong style={{ fontSize: '1.05rem', color: '#2C3E40', lineHeight: 1.4, display: 'block' }}>
                     {nextPost.title}
                   </strong>
                 </Link>
@@ -486,12 +486,12 @@ export default async function BlogPostPage({ params }) {
               gap: '0.6rem',
               padding: '0.85rem 2rem',
               backgroundColor: '#FFFFFF',
-              color: '#0F172A',
+              color: '#2C3E40',
               fontWeight: '700',
               borderRadius: '9999px',
               textDecoration: 'none',
               boxShadow: '0 4px 20px rgba(0, 0, 0, 0.06)',
-              border: '1px solid #E2E8F0',
+              border: '1px solid #E3EBE4',
             }}
           >
             ← Ver todos los artículos del Blog

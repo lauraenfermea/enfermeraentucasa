@@ -22,7 +22,7 @@ function renderTextWithLinks(text) {
         target={url.startsWith('http') ? '_blank' : '_self'}
         rel="noopener noreferrer"
         style={{
-          color: '#2563EB',
+          color: '#4A5F62',
           fontWeight: '600',
           textDecoration: 'underline',
           textUnderlineOffset: '4px',
@@ -53,21 +53,21 @@ function SmartParagraph({ text, style }) {
 
       return (
         <div style={{ marginBottom: '2rem' }}>
-          <p style={{ ...style, fontWeight: '700', color: '#0F172A', marginBottom: '0.8rem' }}>
+          <p style={{ ...style, fontWeight: '700', color: '#2C3E40', marginBottom: '0.8rem' }}>
             {renderTextWithLinks(headerPart)}:
           </p>
           <div style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))',
             gap: '0.75rem',
-            backgroundColor: '#F0FDF4',
-            border: '1px solid #BBF7D0',
+            backgroundColor: '#E3EBE4',
+            border: '1px solid #CBD9CE',
             borderRadius: '14px',
             padding: '1.25rem 1.5rem',
             margin: '1rem 0 1.5rem',
           }}>
             {listItems.map((item, idx) => (
-              <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: '#166534', fontWeight: '600', fontSize: '1.02rem' }}>
+              <div key={idx} style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: '#4A5F62', fontWeight: '600', fontSize: '1.02rem' }}>
                 <span style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -75,8 +75,8 @@ function SmartParagraph({ text, style }) {
                   width: '24px',
                   height: '24px',
                   borderRadius: '50%',
-                  backgroundColor: '#DCFCE7',
-                  color: '#15803D',
+                  backgroundColor: '#E3EBE4',
+                  color: '#4A5F62',
                   fontSize: '0.85rem',
                   fontWeight: '800',
                   flexShrink: 0
@@ -98,12 +98,12 @@ function SmartParagraph({ text, style }) {
         margin: '1.2rem 0 1.8rem 1rem',
         paddingLeft: '1rem',
         listStyleType: 'disc',
-        color: '#0F172A',
+        color: '#2C3E40',
         lineHeight: 1.8,
         fontSize: '1.1rem'
       }}>
         {items.map((item, idx) => (
-          <li key={idx} style={{ marginBottom: '0.5rem', color: '#334155' }}>
+          <li key={idx} style={{ marginBottom: '0.5rem', color: '#4A5F62' }}>
             {renderTextWithLinks(item.replace(/^[-•]\s*/, ''))}
           </li>
         ))}
@@ -122,7 +122,7 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
   const paragraphStyle = {
     marginBottom: '1.6rem',
     lineHeight: '1.85',
-    color: '#334155',
+    color: '#4A5F62',
     fontSize: '1.125rem',
     letterSpacing: '-0.01em',
   };
@@ -137,10 +137,10 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
                 <h2 style={{
                   fontSize: 'clamp(1.5rem, 3.5vw, 2.1rem)',
                   fontWeight: '800',
-                  color: block.color || '#0F172A',
+                  color: block.color || '#2C3E40',
                   letterSpacing: '-0.02em',
                   lineHeight: 1.3,
-                  borderLeft: '5px solid #0D5C63',
+                  borderLeft: '5px solid #628385',
                   paddingLeft: '1rem',
                   display: 'flex',
                   alignItems: 'center',
@@ -157,7 +157,7 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
               <h3 key={i} style={{
                 fontSize: '1.45rem',
                 fontWeight: '700',
-                color: block.color || '#2563EB',
+                color: block.color || '#4A5F62',
                 marginTop: '2.2rem',
                 marginBottom: '0.9rem',
                 letterSpacing: '-0.01em',
@@ -166,7 +166,7 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
                 alignItems: 'center',
                 gap: '0.5rem'
               }}>
-                <span style={{ color: '#2563EB' }}>▪</span> {block.text}
+                <span style={{ color: '#4A5F62' }}>▪</span> {block.text}
               </h3>
             );
           }
@@ -179,8 +179,8 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
                   borderRadius: '20px',
                   overflow: 'hidden',
                   boxShadow: '0 12px 35px rgba(15, 23, 42, 0.09)',
-                  border: '1px solid #E2E8F0',
-                  backgroundColor: '#F8FAFC',
+                  border: '1px solid #E3EBE4',
+                  backgroundColor: '#F8FBF8',
                 }}>
                   <img
                     src={src}
@@ -216,10 +216,10 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
               <blockquote key={i} style={{
                 margin: '2.5rem 0',
                 padding: '1.5rem 2rem',
-                backgroundColor: block.bgColor || '#EFF6FF',
-                borderLeft: `6px solid ${block.borderColor || '#2563EB'}`,
+                backgroundColor: block.bgColor || '#E3EBE4',
+                borderLeft: `6px solid ${block.borderColor || '#4A5F62'}`,
                 borderRadius: '0 16px 16px 0',
-                color: block.textColor || '#1E40AF',
+                color: block.textColor || '#2C3E40',
                 fontSize: '1.18rem',
                 fontStyle: 'italic',
                 lineHeight: 1.75,
@@ -243,8 +243,8 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.75rem',
-                    padding: '1rem 2.5rem',
-                    backgroundColor: block.bgColor || '#10B981',
+                    padding: '1rem clamp(1rem, 4vw, 2.5rem)',
+                    backgroundColor: block.bgColor || '#4A5F62',
                     color: block.textColor || '#FFFFFF',
                     borderRadius: '9999px',
                     fontWeight: '800',
