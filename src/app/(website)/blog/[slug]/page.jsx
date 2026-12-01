@@ -182,7 +182,7 @@ export default async function BlogPostPage({ params }) {
       />
       {/* Top Header Hero Banner */}
       <section style={{
-        background: 'linear-gradient(135deg, #2C3E40 0%, #628385 60%, #4A5F62 100%)',
+        background: 'linear-gradient(135deg, #4A5F62 0%, #628385 100%)',
         padding: '5.5rem 1rem 4.5rem',
         color: 'white',
         position: 'relative',
@@ -196,7 +196,7 @@ export default async function BlogPostPage({ params }) {
           transform: 'translateX(-50%)',
           width: '600px',
           height: '600px',
-          background: 'radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(0,0,0,0) 70%)',
+          background: 'radial-gradient(circle, rgba(130, 155, 140, 0.15) 0%, rgba(0,0,0,0) 70%)',
           pointerEvents: 'none',
         }} />
 
@@ -225,13 +225,13 @@ export default async function BlogPostPage({ params }) {
             </Link>
 
             <span style={{
-              backgroundColor: 'rgba(16, 185, 129, 0.25)',
+              backgroundColor: 'rgba(130, 155, 140, 0.25)',
               color: '#E3EBE4',
               padding: '0.4rem 1rem',
               borderRadius: '9999px',
               fontSize: '0.85rem',
               fontWeight: '700',
-              border: '1px solid rgba(52, 211, 153, 0.3)',
+              border: '1px solid rgba(227, 235, 228, 0.3)',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
             }}>
@@ -384,7 +384,7 @@ export default async function BlogPostPage({ params }) {
                 justifyContent: 'center',
                 fontSize: '2rem',
                 flexShrink: 0,
-                boxShadow: '0 8px 20px rgba(16, 185, 129, 0.3)',
+                boxShadow: '0 8px 20px rgba(130, 155, 140, 0.3)',
               }}>
                 👩‍⚕️
               </div>
@@ -411,7 +411,7 @@ export default async function BlogPostPage({ params }) {
                   borderRadius: '9999px',
                   textDecoration: 'none',
                   fontSize: '1rem',
-                  boxShadow: '0 8px 20px rgba(16, 185, 129, 0.35)',
+                  boxShadow: '0 8px 20px rgba(130, 155, 140, 0.35)',
                   flexShrink: 0,
                 }}
               >
