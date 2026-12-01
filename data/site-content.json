@@ -371,7 +371,7 @@
     {
       "id": "5",
       "slug": "precio-enfermera-domicilio-zaragoza",
-      "title": "¿Cuánto cuesta una enfermera a domicilio en Zaragoza?",
+      "title": "¿Cuánto cuesta una enfermera a domicilio en Zaragoza? Tarifas y servicios",
       "description": "Tarifas orientativas de enfermería a domicilio, curas e inyectables en Zaragoza.",
       "seoTitle": "¿Cuánto cuesta una enfermera a domicilio en Zaragoza?",
       "seoDescription": "Tarifas orientativas de enfermería a domicilio, curas e inyectables en Zaragoza.",
@@ -381,37 +381,149 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "En Enfermera en tu casa, las visitas básicas parten de 38 € y los cuidados especializados de 50 €. El presupuesto depende del procedimiento y de las necesidades de cada paciente."
-        },
-        {
-          "type": "heading2",
-          "text": "Qué incluye cada tipo de visita"
+          "text": "Contratar una enfermera a domicilio en Zaragoza permite recibir cuidados sanitarios profesionales sin necesidad de desplazarse a un centro sanitario, siempre que el procedimiento pueda realizarse de forma segura en casa."
         },
         {
           "type": "paragraph",
-          "text": "Las curas sencillas y los inyectables prescritos se encuadran en las visitas básicas. Las heridas complejas y determinados cuidados de sondas u ostomías requieren valoración especializada. Las analíticas y pastilleros tienen precio a consultar."
+          "text": "En Enfermera en tu casa somos enfermeras colegiadas y ofrecemos atención individualizada, adaptada a las necesidades de cada paciente."
         },
         {
           "type": "heading2",
-          "text": "Visitas repetidas"
+          "text": "¿Cuál es el precio de una enfermera a domicilio en Zaragoza?"
         },
         {
           "type": "paragraph",
-          "text": "Si necesitas varias visitas, consulta los bonos disponibles y confirma el precio total antes de contratar. Puedes consultar los [servicios de enfermería a domicilio](/enfermera-a-domicilio-zaragoza)."
+          "text": "Nuestras tarifas dependen del tipo de cuidado y de la complejidad del procedimiento."
+        },
+        {
+          "type": "html",
+          "html": "<div style=\"overflow-x:auto\"><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th scope=\"col\" style=\"text-align:left;padding:12px;background:#E3EBE4\">Servicio</th><th scope=\"col\" style=\"padding:12px;background:#E3EBE4\">Precio por visita</th></tr></thead><tbody><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Curas sencillas</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 38 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Administración de heparina</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 38 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Inyecciones intramusculares y subcutáneas</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 38 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Retirada de puntos y grapas</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 38 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Control de constantes vitales</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 38 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Curas complejas y úlceras</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 50 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Cuidados de sondas y ostomías</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Desde 50 €</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Extracciones de sangre</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Consultar</td></tr><tr><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Preparación de pastilleros</td><td style=\"padding:10px;border-bottom:1px solid #E3EBE4\">Consultar</td></tr></tbody></table></div>"
+        },
+        {
+          "type": "paragraph",
+          "text": "Los precios son orientativos y se confirman antes de realizar la visita."
+        },
+        {
+          "type": "heading2",
+          "text": "¿Cuánto cuesta contratar varias visitas de enfermería?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Algunos tratamientos requieren visitas durante varios días o semanas, como ocurre con la administración de heparina después de una operación o el seguimiento de una úlcera."
+        },
+        {
+          "type": "paragraph",
+          "text": "Disponemos de bonos que permiten reducir el coste por sesión en los servicios a los que resulten aplicables, ya que aplicamos un descuento sobre el total de sesiones."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consulta las condiciones y la disponibilidad de los bonos para tu tratamiento."
+        },
+        {
+          "type": "heading2",
+          "text": "¿De qué depende el precio de una visita?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El presupuesto puede variar según:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- El procedimiento sanitario que necesites.\n- La complejidad de las curas.\n- El material necesario.\n- La frecuencia de las visitas.\n- La localización del domicilio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de confirmar la cita, valoramos tus necesidades y te informamos del presupuesto."
+        },
+        {
+          "type": "heading2",
+          "text": "¿Cuándo contratar una enfermera privada a domicilio?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La enfermería domiciliaria puede resultar especialmente útil en situaciones como:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Recuperación después de una intervención quirúrgica.\n- Dificultades de movilidad.\n- Tratamientos con medicación inyectable prescrita.\n- Heridas que requieren curas periódicas.\n- Cuidados de ostomías y sondas.\n- Necesidad de apoyo en la organización de la medicación."
+        },
+        {
+          "type": "heading2",
+          "text": "Preguntas frecuentes"
+        },
+        {
+          "type": "heading3",
+          "text": "¿Puedo contratar una sola visita?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sí. Puedes solicitar una visita puntual sin necesidad de contratar un bono."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Necesito una prescripción médica?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Para administrar medicamentos o realizar procedimientos que requieran prescripción, deberás disponer de las indicaciones sanitarias correspondientes."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Atendéis los fines de semana?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nuestro horario de atención es de lunes a domingo, de 8:00 a 22:00, con visitas previa cita y según disponibilidad."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Una enfermera a domicilio es lo mismo que una cuidadora?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. La enfermera realiza cuidados sanitarios profesionales. Una cuidadora presta apoyo en las actividades cotidianas, el acompañamiento y la atención personal. Son figuras distintas, aunque en Enfermera en tu casa también disponemos de cuidadoras."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Puedo contratar el servicio para un familiar?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sí. Puedes contactar con nosotras para organizar los cuidados de un familiar, respetando su consentimiento y necesidades."
+        },
+        {
+          "type": "heading2",
+          "text": "Solicita tu presupuesto de enfermería a domicilio en Zaragoza"
+        },
+        {
+          "type": "paragraph",
+          "text": "En Enfermera en tu casa ofrecemos cuidados profesionales en el domicilio del paciente."
+        },
+        {
+          "type": "paragraph",
+          "text": "Consulta nuestros [servicios de enfermería a domicilio en Zaragoza](/enfermera-a-domicilio-zaragoza) o contacta directamente con nosotras."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teléfono: 641 63 57 05"
         },
         {
           "type": "cta",
-          "text": "Consultar disponibilidad por WhatsApp",
+          "text": "Solicitar presupuesto por WhatsApp",
           "url": "https://wa.me/34641635705",
           "bgColor": "#4A5F62",
           "textColor": "#FFFFFF"
+        },
+        {
+          "type": "paragraph",
+          "text": "Servicio sanitario programado. No sustituye a los servicios de urgencias."
         }
       ]
     },
     {
       "id": "6",
       "slug": "analitica-sangre-casa-zaragoza",
-      "title": "Cómo solicitar una analítica de sangre a domicilio en Zaragoza",
+      "title": "Analíticas de sangre a domicilio en Zaragoza: cómo funcionan y qué necesitas",
       "description": "Qué necesitas preparar para una extracción de sangre en casa y cómo consultar disponibilidad.",
       "seoTitle": "Cómo solicitar una analítica de sangre a domicilio en Zaragoza",
       "seoDescription": "Qué necesitas preparar para una extracción de sangre en casa y cómo consultar disponibilidad.",
@@ -421,23 +533,151 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Si tienes una analítica indicada y dificultades para desplazarte, puedes consultar la posibilidad de realizar la extracción en casa."
-        },
-        {
-          "type": "heading2",
-          "text": "Antes de reservar"
+          "text": "¿Necesitas hacerte una analítica de sangre, pero tienes dificultades para desplazarte al centro sanitario o al laboratorio?"
         },
         {
           "type": "paragraph",
-          "text": "Ten a mano la petición de análisis y confirma con el laboratorio las condiciones de recogida, procesamiento y entrega de resultados. El ayuno depende de las pruebas solicitadas; no suspendas medicación por tu cuenta."
+          "text": "En Enfermera en tu casa ofrecemos un servicio de extracción de sangre a domicilio en Zaragoza, realizado por enfermeras, previa coordinación de las pruebas solicitadas."
         },
         {
           "type": "heading2",
-          "text": "Cómo solicitar una visita"
+          "text": "¿En qué consiste una extracción de sangre a domicilio?"
         },
         {
           "type": "paragraph",
-          "text": "Indica la zona de Zaragoza, las pruebas solicitadas y el horario requerido. Confirmaremos la viabilidad y el presupuesto antes de la visita. Más información sobre [analíticas a domicilio](/analiticas-a-domicilio-zaragoza)."
+          "text": "Una enfermera se desplaza hasta tu vivienda para realizar la extracción de las muestras sanguíneas necesarias para la analítica."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de la visita se confirman la petición de análisis, el material necesario y las condiciones de conservación y entrega de las muestras al laboratorio."
+        },
+        {
+          "type": "heading2",
+          "text": "¿Quién puede beneficiarse de este servicio?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Las extracciones a domicilio pueden ser especialmente útiles para:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Personas mayores o dependientes.\n- Pacientes con movilidad reducida.\n- Personas en recuperación tras una operación.\n- Pacientes que necesitan controles analíticos periódicos.\n- Personas que desean evitar desplazamientos por motivos personales o laborales."
+        },
+        {
+          "type": "heading2",
+          "text": "¿Cómo solicitar una analítica de sangre a domicilio en Zaragoza?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El proceso es sencillo:"
+        },
+        {
+          "type": "html",
+          "html": "<ol style='padding-left:1.5rem;line-height:1.85'><li>Contacta con nosotras por teléfono o WhatsApp.</li><li>Indícanos qué pruebas necesitas realizar y si dispones de una petición de análisis.</li><li>Coordinamos las condiciones de extracción y entrega de las muestras.</li><li>Confirmamos el presupuesto, la fecha y la hora de la visita.</li><li>Una enfermera realiza la extracción en tu domicilio.</li></ol>"
+        },
+        {
+          "type": "heading2",
+          "text": "¿Cómo prepararse para una analítica de sangre?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La preparación depende de las pruebas solicitadas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes de la extracción, es importante:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Confirmar si necesitas estar en ayunas.\n- Tener preparada la petición de análisis.\n- Informar a la enfermera si tomas anticoagulantes o tienes antecedentes de mareos durante las extracciones.\n- No suspender ni modificar tu medicación habitual sin indicación sanitaria."
+        },
+        {
+          "type": "paragraph",
+          "text": "No todas las analíticas requieren ayuno. Sigue siempre las instrucciones del laboratorio o del profesional que haya solicitado las pruebas."
+        },
+        {
+          "type": "heading2",
+          "text": "¿Cuánto cuesta una analítica a domicilio en Zaragoza?"
+        },
+        {
+          "type": "paragraph",
+          "text": "El precio depende de las características de la extracción, las pruebas solicitadas y la coordinación necesaria con el laboratorio."
+        },
+        {
+          "type": "paragraph",
+          "text": "Es importante diferenciar entre el coste del servicio de extracción domiciliaria y el coste del procesamiento de las muestras."
+        },
+        {
+          "type": "paragraph",
+          "text": "Contacta con nosotras para recibir un presupuesto adaptado a tu caso."
+        },
+        {
+          "type": "heading2",
+          "text": "Preguntas frecuentes sobre las analíticas a domicilio"
+        },
+        {
+          "type": "heading3",
+          "text": "¿Necesito una petición médica?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depende de las pruebas y del laboratorio. Antes de organizar la visita, confirmaremos la documentación necesaria."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Puedo hacerme una analítica a primera hora de la mañana?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puedes solicitar una cita de mañana, especialmente si necesitas estar en ayunas. El horario dependerá de la disponibilidad y de las condiciones de procesamiento de las muestras."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Qué ocurre si tengo venas difíciles?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Infórmanos antes de la visita para que podamos valorar las necesidades de la extracción. No siempre es posible garantizar la obtención de una muestra en el primer intento."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Quién me entrega los resultados?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La emisión de los resultados corresponde al laboratorio que procesa las muestras. Si la analítica se realiza a través de la Seguridad Social, el médico solicitante podrá informarte de los resultados. La forma y el plazo de entrega dependerán del laboratorio."
+        },
+        {
+          "type": "heading3",
+          "text": "¿Puedo contratar una extracción para una persona mayor?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sí. Es uno de los casos en los que la extracción domiciliaria puede facilitar el acceso a los controles sanitarios."
+        },
+        {
+          "type": "heading3",
+          "text": "¿La enfermera interpreta los resultados?"
+        },
+        {
+          "type": "paragraph",
+          "text": "La extracción no incluye un diagnóstico médico. Los resultados deben valorarse en función de la situación clínica por el profesional sanitario correspondiente."
+        },
+        {
+          "type": "heading2",
+          "text": "Reserva una extracción de sangre en tu domicilio"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si necesitas una analítica sin desplazarte, consulta nuestro servicio de [extracciones de sangre a domicilio en Zaragoza](/analiticas-a-domicilio-zaragoza)."
+        },
+        {
+          "type": "paragraph",
+          "text": "En Enfermera en tu casa te informaremos de las opciones disponibles y de cómo organizar la visita."
+        },
+        {
+          "type": "paragraph",
+          "text": "Teléfono: 641 63 57 05"
         },
         {
           "type": "cta",
@@ -445,6 +685,10 @@
           "url": "https://wa.me/34641635705",
           "bgColor": "#4A5F62",
           "textColor": "#FFFFFF"
+        },
+        {
+          "type": "paragraph",
+          "text": "Atención de lunes a domingo, de 8:00 a 22:00, previa cita y según disponibilidad."
         }
       ]
     },
