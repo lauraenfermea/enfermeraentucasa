@@ -321,7 +321,7 @@ export default async function BlogPostPage({ params }) {
         <div style={{ marginTop: '-2.5rem', position: 'relative', zIndex: 20 }}>
           <div className="container" style={{ maxWidth: '940px', margin: '0 auto', padding: '0 1rem' }}>
             <div style={{
-              maxWidth: slug === 'precio-enfermera-domicilio-zaragoza' ? '680px' : undefined,
+              maxWidth: ['precio-enfermera-domicilio-zaragoza', 'analitica-sangre-casa-zaragoza'].includes(slug) ? '680px' : undefined,
               margin: '0 auto',
               borderRadius: '24px',
               overflow: 'hidden',
@@ -335,7 +335,7 @@ export default async function BlogPostPage({ params }) {
                 style={{
                   width: '100%',
                   height: 'auto',
-                  maxHeight: slug === 'precio-enfermera-domicilio-zaragoza' ? '380px' : '500px',
+                  maxHeight: ['precio-enfermera-domicilio-zaragoza', 'analitica-sangre-casa-zaragoza'].includes(slug) ? '380px' : '500px',
                   objectFit: 'cover',
                   display: 'block',
                 }}
