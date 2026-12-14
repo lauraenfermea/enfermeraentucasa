@@ -20,7 +20,7 @@
       "heading": "Enfermera a domicilio en Zaragoza",
       "body": "Atención sanitaria profesional en tu hogar.\n- Sin esperas ni desplazamientos.\n- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar.",
       "primaryCtaText": "Solicitar Atención por WhatsApp",
-      "primaryCtaUrl": "https://wa.me/34641635705",
+      "primaryCtaUrl": "https://wa.me/34747009388",
       "secondaryCtaText": "Enviar email",
       "secondaryCtaUrl": "mailto:info@enfermeraentucasa.es"
     },
@@ -54,7 +54,7 @@
       "title": "¿Tienes alguna duda sobre tus cuidados?",
       "subtitle": "Estamos aquí para asesorarte sin compromiso.",
       "buttonText": "Contactar Ahora",
-      "buttonUrl": "https://wa.me/34641635705"
+      "buttonUrl": "https://wa.me/34747009388"
     },
     "mapSection": {
       "title": "Zona de Cobertura en Zaragoza",
@@ -423,7 +423,7 @@
         {
           "type": "cta",
           "text": "Solicitar Consulta Sanitaria a Domicilio por WhatsApp",
-          "url": "https://wa.me/34641635705",
+          "url": "https://wa.me/34747009388",
           "bgColor": "#10B981",
           "textColor": "#FFFFFF"
         }
@@ -468,7 +468,7 @@
         {
           "type": "cta",
           "text": "Contactar con Enfermera Colegiada en Zaragoza",
-          "url": "https://wa.me/34641635705",
+          "url": "https://wa.me/34747009388",
           "bgColor": "#10B981",
           "textColor": "#FFFFFF"
         }
@@ -705,7 +705,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Zaragoza ┬á|┬á +34 641 635 705┬á |┬á info@enfermeraentucasa.es"
+          "text": "Zaragoza ┬á|┬á +34 747 009 388┬á |┬á info@enfermeraentucasa.es"
         },
         {
           "type": "heading2",
@@ -795,7 +795,7 @@
         {
           "type": "cta",
           "text": "Solicitar Asistencia o Valoración a Domicilio",
-          "url": "https://wa.me/34641635705",
+          "url": "https://wa.me/34747009388",
           "bgColor": "#10B981",
           "textColor": "#FFFFFF"
         }
@@ -842,7 +842,7 @@
   "settings": {
     "siteName": "Enfermera en tu casa",
     "phone": "+34 641 63 57 05",
-    "whatsapp": "https://wa.me/34641635705",
+    "whatsapp": "https://wa.me/34747009388",
     "email": "info@enfermeraentucasa.es",
     "location": "Zaragoza, España",
     "address": "Zaragoza centro urbano",
