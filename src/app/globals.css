@@ -660,3 +660,21 @@ h1, h2, h3, h4 {
   .whatsapp-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 }
 @media (prefers-reduced-motion: reduce) { .whatsapp-float { animation: none; transition: none; } }
+
+@media (max-width: 768px) {
+  .app-header { padding: .5rem 0 !important; background: #527365 !important; }
+  .app-header .header-grid { gap: .5rem; }
+  .app-header a > img { width: 48px !important; height: 48px !important; flex-shrink: 0; }
+  .mobile-header-title { font-size: 1.05rem; margin-left: .65rem; line-height: 1.25; }
+  .hero-content { padding: 1.5rem 1rem 1.75rem; }
+  .hero-content h1.hero-heading { font-size: clamp(1.75rem, 7.5vw, 2.25rem) !important; line-height: 1.15; }
+  .hero-overlay { background: rgba(248,251,248,.94) !important; }
+  .hero-mobile-summary { color: #2c3e40; font-size: 1rem; line-height: 1.45; }
+  .hero-mobile-summary p + p { margin-top: .55rem; }
+  .hero-mobile-trust { font-size: .9rem; font-weight: 600; color: #385b4c; }
+  .hero-actions { gap: .55rem !important; margin-top: 1rem !important; }
+  .hero-actions .hero-btn { padding: .7rem 1rem; font-size: 1rem; border-radius: 12px; }
+  .hero-actions .hero-btn-primary { background: #466b59; }
+  .hero-actions .hero-btn-secondary { border-color: #527365; color: #385b4c; }
+  body:has(.hero-wrapper) .whatsapp-float { display: none; }
+}
