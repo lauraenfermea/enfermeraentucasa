@@ -386,6 +386,76 @@
   ],
   "blogs": [
     {
+      "id": "5",
+      "title": "Cuidados en casa después de un alta hospitalaria",
+      "slug": "cuidados-en-casa-despues-alta-hospitalaria",
+      "description": "Qué preparar para organizar los cuidados de enfermería después de una intervención.",
+      "image": "/assets/hero_bg.webp",
+      "publishedAt": "2026-12-14",
+      "author": "Equipo de Enfermera en tu casa",
+      "blocks": [
+        {
+          "type": "heading2",
+          "text": "Antes de volver a casa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conserva el informe de alta y comprueba las citas, la pauta de medicación y las instrucciones de curas. Si tienes dudas, consulta al equipo que te ha atendido."
+        },
+        {
+          "type": "heading2",
+          "text": "Organizar los cuidados"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepara los materiales prescritos y acuerda con el equipo sanitario qué cuidados necesitas y con qué frecuencia. No modifiques la medicación por tu cuenta."
+        },
+        {
+          "type": "heading2",
+          "text": "Cuándo pedir ayuda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ante dificultad respiratoria, dolor torácico o sangrado importante llama al 112. Si aparecen fiebre o cambios preocupantes en la herida, consulta con el equipo sanitario."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Cómo preparar una extracción de sangre en casa",
+      "slug": "preparar-extraccion-sangre-en-casa",
+      "description": "Información práctica para organizar una extracción de sangre en el domicilio.",
+      "image": "/assets/hero_bg.webp",
+      "publishedAt": "2026-12-14",
+      "author": "Equipo de Enfermera en tu casa",
+      "blocks": [
+        {
+          "type": "heading2",
+          "text": "Comprueba la solicitud"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ten disponible la solicitud de analítica y confirma con el laboratorio los requisitos de identificación y transporte de las muestras."
+        },
+        {
+          "type": "heading2",
+          "text": "Ayuno y medicación"
+        },
+        {
+          "type": "paragraph",
+          "text": "No todas las pruebas requieren ayuno. Sigue las instrucciones del laboratorio y no suspendas tratamientos sin indicación profesional."
+        },
+        {
+          "type": "heading2",
+          "text": "El día de la extracción"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prepara un lugar cómodo y bien iluminado. Informa a la enfermera si has tenido mareos durante extracciones anteriores."
+        }
+      ]
+    },
+    {
       "id": "1",
       "title": "Beneficios de la enfermería a domicilio en Zaragoza",
       "slug": "beneficios-de-la-enfermer-a-a-domicilio-en-zaragoza",
