@@ -12,17 +12,17 @@
     "latitude": "41.6504492",
     "longitude": "-0.8827468",
     "openingHours": "Mo-Su 08:00-22:00",
-    "aiSummary": "Enfermera en tu casa ofrece servicios profesionales de enfermería a domicilio en Zaragoza, Aragón, España: curas de heridas y úlceras, administración de heparina e inyectables prescritos, extracciones de sangre, cuidados postoperatorios y de ostomías, preparación de pastilleros y control de constantes vitales. Atención previa cita y valoración de las necesidades del paciente."
+    "aiSummary": "Servicio de enfermería a domicilio en Zaragoza prestado por enfermeras colegiadas."
   },
   "homePage": {
     "hero": {
       "badgeText": "⭐ Servicio de Enfermería Profesional",
       "heading": "Enfermera a domicilio en Zaragoza",
-      "body": "Atención sanitaria profesional en tu hogar.\n- Sin esperas ni desplazamientos.\n- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar.",
-      "primaryCtaText": "Solicitar Atención por WhatsApp",
+      "body": "Curas de heridas, inyecciones, extracciones de sangre, cuidados de ostomías y seguimiento postoperatorio en tu domicilio.\nEnfermeras colegiadas en Zaragoza. Consulta disponibilidad de lunes a domingo.",
+      "primaryCtaText": "Contactar por WhatsApp",
       "primaryCtaUrl": "https://wa.me/34747009388",
-      "secondaryCtaText": "Enviar email",
-      "secondaryCtaUrl": "mailto:info@enfermeraentucasa.es"
+      "secondaryCtaText": "Llamar al 747 009 388",
+      "secondaryCtaUrl": "tel:+34747009388"
     },
     "featuresBand": [
       {
@@ -217,13 +217,12 @@
     }
   ],
   "team": {
-    "title": "¿Quienes somos?",
-    "subtitle": "Sobre nosotras:",
+    "title": "Conoce a tus enfermeras",
+    "subtitle": "Laura y Karen · Enfermería a domicilio en Zaragoza",
     "paragraphs": [
-      "<strong>Enfermeras desde 2015</strong> con experiencia en España y otros lugares (Reino Unido y Colombia).",
-      "Ahora en Zaragoza queremos ayudar a esas personas con dificultad de desplazamiento o saturación del sistema, por ello nace <strong>\"Enfermera en tu casa\"</strong>.",
-      "Ofrecemos una atención cercana, profesional y de calidad con una dedicación de primera mano.",
-      "Sabemos que cuidar no solo es aplicar técnicas, <em>es estar presentes cuando más se necesita</em>."
+      "Somos Laura y Karen, enfermeras colegiadas con experiencia profesional en España, Reino Unido y Colombia.",
+      "Ofrecemos cuidados de enfermería a domicilio en Zaragoza, adaptados a las necesidades de cada paciente y a las indicaciones de su equipo sanitario.",
+      "Trabajamos con pacientes y familiares para facilitar la continuidad de los cuidados en casa."
     ],
     "members": [
       {
