@@ -3,7 +3,7 @@ import ClientLayout from '../../components/ClientLayout';
 import { draftMode } from 'next/headers';
 import { getClient } from '../../sanity/client';
 import { VisualEditing } from 'next-sanity/visual-editing';
-import { Analytics } from '@vercel/analytics/next';
+
 import fs from 'fs';
 import path from 'path';
 
@@ -69,9 +69,7 @@ export default async function RootLayout({ children }) {
 
   return (
     <html lang="es">
-      <head>
-        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
-      </head>
+      
       <body>
         <ClientLayout settings={settings}>
           {children}
@@ -97,7 +95,7 @@ export default async function RootLayout({ children }) {
         </a>
 
         {isDraftMode && <VisualEditing />}
-        <Analytics />
+        
       </body>
     </html>
   );
