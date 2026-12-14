@@ -100,11 +100,12 @@ export default function Rates({
           <h2 className="section-title" style={{ fontSize: 'clamp(2.5rem, 4vw, 3.5rem)', color: titleColor }}>
             {titleText}
           </h2>
+          <p>Tarifas orientativas por intervención. Consulta el presupuesto y las condiciones antes de reservar.</p>
         </div>
 
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
           gap: '2.5rem',
           maxWidth: '1150px',
           margin: '0 auto',
@@ -153,7 +154,7 @@ export default function Rates({
                   fontWeight: '700',
                   boxShadow: '0 4px 10px rgba(255, 184, 0, 0.25)'
                 }}>
-                  Servicio Recomendado
+                  Información del servicio
                 </div>
               )}
               
@@ -267,7 +268,7 @@ export default function Rates({
               fontWeight: '700',
               boxShadow: '0 4px 10px rgba(255, 184, 0, 0.25)'
             }}>
-              Servicio Recomendado
+              Información del servicio
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', position: 'relative', zIndex: 2 }}>
