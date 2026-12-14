@@ -1318,7 +1318,7 @@ function CustomPagesTab({ customPages = [], filter = "", onChange, onUploadImage
     if (blockType === "heading2") newBlock = { type: "heading2", text: "", color: "#0F172A", align: "left" };
     if (blockType === "heading3") newBlock = { type: "heading3", text: "", color: "#2563EB", align: "left" };
     if (blockType === "quote") newBlock = { type: "quote", text: "", bgColor: "#EFF6FF", borderColor: "#2563EB", textColor: "#1E40AF" };
-    if (blockType === "cta") newBlock = { type: "cta", text: "Solicitar Atención por WhatsApp", url: "https://wa.me/34641635705", bgColor: "#2563EB", textColor: "#FFFFFF", align: "center" };
+    if (blockType === "cta") newBlock = { type: "cta", text: "Solicitar Atención por WhatsApp", url: "https://wa.me/34747009388", bgColor: "#2563EB", textColor: "#FFFFFF", align: "center" };
     if (blockType === "html") newBlock = { type: "html", text: "<div>Bloque HTML personalizado</div>" };
     
     updatePage(pageIdx, { ...page, blocks: [...blocks, newBlock] });
@@ -1360,7 +1360,7 @@ function CustomPagesTab({ customPages = [], filter = "", onChange, onUploadImage
   function insertHyperlinkHelper(pageIdx, blockIdx, currentText) {
     const label = prompt("Introduce el texto visible del enlace (ej: Ver Tarifas):");
     if (!label) return;
-    const url = prompt("Introduce la URL destino (ej: https://wa.me/34641635705 o /blog):");
+    const url = prompt("Introduce la URL destino (ej: https://wa.me/34747009388 o /blog):");
     if (!url) return;
 
     const markdownLink = `[${label}](${url})`;
@@ -1606,7 +1606,7 @@ function CustomPagesTab({ customPages = [], filter = "", onChange, onUploadImage
                               <input
                                 type="text"
                                 value={b.url || ""}
-                                placeholder="https://wa.me/34641635705"
+                                placeholder="https://wa.me/34747009388"
                                 onChange={(e) => updateBlock(idx, bIdx, { ...b, url: e.target.value })}
                                 style={inputSmallStyle}
                               />
@@ -1717,7 +1717,7 @@ function RichBlogsTab({ blogs = [], filter = "", onChange, onUploadImage, showTo
     if (blockType === "heading2") newBlock = { type: "heading2", text: "", color: "#0F172A", align: "left" };
     if (blockType === "heading3") newBlock = { type: "heading3", text: "", color: "#2563EB", align: "left" };
     if (blockType === "quote") newBlock = { type: "quote", text: "", bgColor: "#EFF6FF", borderColor: "#2563EB", textColor: "#1E40AF" };
-    if (blockType === "cta") newBlock = { type: "cta", text: "Solicitar Atención por WhatsApp", url: "https://wa.me/34641635705", bgColor: "#2563EB", textColor: "#FFFFFF", align: "center" };
+    if (blockType === "cta") newBlock = { type: "cta", text: "Solicitar Atención por WhatsApp", url: "https://wa.me/34747009388", bgColor: "#2563EB", textColor: "#FFFFFF", align: "center" };
     if (blockType === "html") newBlock = { type: "html", text: "<div>Bloque HTML personalizado</div>" };
     
     updateBlog(blogIdx, { ...post, blocks: [...blocks, newBlock] });
@@ -1759,7 +1759,7 @@ function RichBlogsTab({ blogs = [], filter = "", onChange, onUploadImage, showTo
   function insertHyperlinkHelper(blogIdx, blockIdx, currentText) {
     const label = prompt("Introduce el texto visible del enlace (ej: Ver Tarifas):");
     if (!label) return;
-    const url = prompt("Introduce la URL destino (ej: https://wa.me/34641635705 o #servicios):");
+    const url = prompt("Introduce la URL destino (ej: https://wa.me/34747009388 o #servicios):");
     if (!url) return;
 
     const markdownLink = `[${label}](${url})`;
@@ -2106,7 +2106,7 @@ function RichBlogsTab({ blogs = [], filter = "", onChange, onUploadImage, showTo
                               <input
                                 type="text"
                                 value={b.url || ""}
-                                placeholder="https://wa.me/34641635705"
+                                placeholder="https://wa.me/34747009388"
                                 onChange={(e) => updateBlock(idx, bIdx, { ...b, url: e.target.value })}
                                 style={inputSmallStyle}
                               />
@@ -3128,7 +3128,7 @@ function SettingsTab({ settings = {}, onChange }) {
           <input
             type="text"
             value={settings.whatsapp || ""}
-            placeholder="https://wa.me/34641635705"
+            placeholder="https://wa.me/34747009388"
             onChange={(e) => onChange({ ...settings, whatsapp: e.target.value })}
             style={{ width: "100%", padding: "0.7rem", borderRadius: "8px", border: `1px solid ${DESIGN.border}` }}
           />
