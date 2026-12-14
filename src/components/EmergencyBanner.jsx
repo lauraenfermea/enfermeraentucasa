@@ -51,7 +51,7 @@ export default function EmergencyBanner() {
 
             <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
               <a
-                href="tel:+34641635705"
+                href="tel:+34747009388"
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
