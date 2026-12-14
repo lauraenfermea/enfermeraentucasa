@@ -56,7 +56,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
             {/* Contact */}
             <div className="hero-contact">
-              <p className="hero-help">¿Necesitas ayuda?</p>
+              <p className="hero-help">Cuéntanos qué servicio necesitas y en qué zona de Zaragoza. Te informaremos de la disponibilidad y el precio antes de reservar.</p>
               <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
@@ -64,14 +64,14 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             {/* Buttons */}
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
               <motion.a
-                href="https://wa.me/34747009388"
+                href="https://wa.me/34747009388?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20una%20visita%20de%20enfermer%C3%ADa%20a%20domicilio."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hero-btn hero-btn-primary"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                Contactar por WhatsApp
+                Consultar disponibilidad por WhatsApp
               </motion.a>
               <motion.a
                 className="hero-btn hero-btn-secondary"
