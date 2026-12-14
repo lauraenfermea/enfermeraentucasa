@@ -57,14 +57,14 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             {/* Contact */}
             <div className="hero-contact">
               <p className="hero-help">¿Necesitas ayuda?</p>
-              <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34641635705">+34 641 635 705</a></p>
+              <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
 
             {/* Buttons */}
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.75rem' }}>
               <motion.a
-                href="https://wa.me/34641635705"
+                href="https://wa.me/34747009388"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hero-btn hero-btn-primary"
