@@ -43,7 +43,7 @@ export default {
       name: 'whatsappLink',
       title: 'WhatsApp Chat Link',
       type: 'url',
-      initialValue: 'https://wa.me/34641635705',
+      initialValue: 'https://wa.me/34747009388',
     },
     {
       name: 'navLinks',
