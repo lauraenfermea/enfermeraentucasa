@@ -6,7 +6,7 @@ export default function Footer({ settings }) {
   const email = settings?.email || "info@enfermeraentucasa.es";
   const location = settings?.location || "Zaragoza";
   const mapsUrl = settings?.googleMapsUrl || "https://share.google/jfi2BZwBHaDbi7EFt";
-  const phone = settings?.phoneNumber || "+34 641 63 57 05";
+  const phone = settings?.phoneNumber || "+34 747 009 388";
   const phoneClean = phone.replace(/\s+/g, '');
 
   return (
