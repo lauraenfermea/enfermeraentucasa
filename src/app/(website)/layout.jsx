@@ -64,7 +64,8 @@ export default async function RootLayout({ children }) {
     console.error("Failed to fetch global settings, falling back to defaults:", error);
   }
 
-  const whatsapp = settings?.whatsappLink || "https://wa.me/34747009388";
+  settings = { ...settings, phoneNumber: "+34 747 009 388", whatsappLink: "https://wa.me/34747009388" };
+  const whatsapp = settings.whatsappLink;
 
   return (
     <html lang="es">
