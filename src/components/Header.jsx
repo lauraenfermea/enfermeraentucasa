@@ -107,7 +107,7 @@ export default function Header({ settings }) {
             transition={{ delay: 0.4, duration: 0.5 }}
           >
             <a 
-              href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34641635705"}
+              href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34747009388"}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-header-cta" 
@@ -195,7 +195,7 @@ export default function Header({ settings }) {
               ))}
               <div style={{ width: '100%', height: '1px', backgroundColor: 'rgba(255,255,255,0.15)', margin: '0.5rem 0' }}></div>
               <a 
-                href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34641635705"}
+                href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34747009388"}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-header-cta" 
