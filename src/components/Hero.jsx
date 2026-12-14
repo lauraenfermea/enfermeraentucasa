@@ -48,21 +48,26 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             <h1 className="hero-heading">{titleText}</h1>
 
             {/* Body text */}
-            <div className="hero-body">
+            <div className="hero-body hide-mobile">
               {bodyParagraphs.map((para, i) => (
                 <p key={i}>{para}</p>
               ))}
             </div>
 
+            <div className="hero-mobile-summary show-mobile">
+              <p>Cuidados profesionales de enfermería sin salir de casa.</p>
+              <p>Curas, inyecciones, analíticas, ostomías y cuidados postoperatorios.</p>
+              <p className="hero-mobile-trust">✓ Enfermeras colegiadas<br />✓ Disponibilidad de lunes a domingo</p>
+            </div>
             {/* Contact */}
-            <div className="hero-contact">
+            <div className="hero-contact hide-mobile">
               <p className="hero-help">Cuéntanos qué servicio necesitas y en qué zona de Zaragoza. Te informaremos de la disponibilidad y el precio antes de reservar.</p>
               <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
 
             {/* Buttons */}
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
+            <div className="hero-actions" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
               <motion.a
                 href="https://wa.me/34747009388?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20una%20visita%20de%20enfermer%C3%ADa%20a%20domicilio."
                 target="_blank"
@@ -71,7 +76,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                Consultar disponibilidad por WhatsApp
+                <span className="hide-mobile">Consultar disponibilidad por WhatsApp</span><span className="show-mobile">Consultar por WhatsApp</span>
               </motion.a>
               <motion.a
                 className="hero-btn hero-btn-secondary"
