@@ -651,3 +651,12 @@ h1, h2, h3, h4 {
 .blog-card:hover .blog-read-more {
   gap: 0.75rem;
 }
+
+/* Accessible contact actions on small screens */
+.hero-btn { min-height: 48px; }
+.hero-btn:focus-visible, .whatsapp-float:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .hero-content .hero-btn { width: 100%; justify-content: center; text-align: center; }
+  .whatsapp-float { right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) { .whatsapp-float { animation: none; transition: none; } }
