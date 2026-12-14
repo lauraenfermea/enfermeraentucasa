@@ -91,7 +91,7 @@ export default function ContactPage() {
 
           {/* Card 3: Phone */}
           <a 
-            href="tel:+34641635705" 
+            href="tel:+34747009388" 
             style={{ 
               display: 'flex',
               flexDirection: 'column',
@@ -128,7 +128,7 @@ export default function ContactPage() {
 
         <div style={{ marginTop: '5rem', textAlign: 'center' }}>
           <a 
-            href="https://wa.me/34641635705" 
+            href="https://wa.me/34747009388" 
             target="_blank" 
             rel="noopener noreferrer" 
             style={{ 
