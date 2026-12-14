@@ -62,7 +62,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             </div>
 
             {/* Buttons */}
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.75rem' }}>
+            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
               <motion.a
                 href="https://wa.me/34747009388"
                 target="_blank"
@@ -71,16 +71,16 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                Enviar Whatsapp
+                Contactar por WhatsApp
               </motion.a>
               <motion.a
                 className="hero-btn hero-btn-secondary"
-                href="mailto:info@enfermeraentucasa.es"
+                href="tel:+34747009388"
                 style={{ textDecoration: 'none' }}
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                Enviar email
+                Llamar al 747 009 388
               </motion.a>
             </div>
           </motion.div>
