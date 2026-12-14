@@ -75,7 +75,7 @@ export async function POST(req) {
           blocks.push({
             type: 'cta',
             text: 'Solicitar Atención por WhatsApp',
-            url: 'https://wa.me/34641635705',
+            url: 'https://wa.me/34747009388',
             bgColor: '#10B981',
             textColor: '#FFFFFF',
             align: 'center',
