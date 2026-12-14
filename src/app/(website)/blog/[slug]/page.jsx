@@ -395,7 +395,7 @@ export default async function BlogPostPage({ params }) {
                 </p>
               </div>
               <a
-                href="https://wa.me/34641635705?text=Hola,%20he%20le%C3%ADdo%20vuestro%20blog%20y%20quisiera%20solicitar%20informaci%C3%B3n"
+                href="https://wa.me/34747009388?text=Hola,%20he%20le%C3%ADdo%20vuestro%20blog%20y%20quisiera%20solicitar%20informaci%C3%B3n"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
