@@ -54,17 +54,8 @@ export default function MapSection({ title, subtitle, address, embedUrl, mapsUrl
       </div>
 
       {/* Embedded Google Map */}
-      <div style={{ width: '100%', height: '450px', position: 'relative', overflow: 'hidden', boxShadow: 'inset 0 10px 20px rgba(0,0,0,0.03)' }}>
-        <iframe
-          src={mapUrl}
-          width="100%"
-          height="100%"
-          style={{ border: 0 }}
-          allowFullScreen=""
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          title="Ubicación Enfermera en tu casa"
-        ></iframe>
+      <div style={{ width: '100%', height: 'auto', position: 'relative', overflow: 'hidden', boxShadow: 'inset 0 10px 20px rgba(0,0,0,0.03)' }}>
+        <div style={{padding:"2rem",textAlign:"center"}}><a href={directMapsUrl} target="_blank" rel="noopener noreferrer">Abrir mapa externo en Google Maps</a></div>
       </div>
     </section>
   );
