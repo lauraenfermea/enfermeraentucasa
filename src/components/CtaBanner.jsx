@@ -79,7 +79,7 @@ export default function CtaBanner({ title, desc, image, backgroundColor, heading
             <div>
               <AnimatedButton 
                 className="btn-primary" 
-                href="https://wa.me/34641635705"
+                href="https://wa.me/34747009388"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={btnStyle}
