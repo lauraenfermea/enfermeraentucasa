@@ -23,7 +23,7 @@ export default async function ServicePage({params}) {
   const specialist = rates.find(r=>r.id==='especializado')?.price || 'Consultar';
   const prices = {'curas-a-domicilio-zaragoza': 'Curas sencillas: '+basic+'. Curas complejas: '+specialist+'.','analiticas-a-domicilio-zaragoza':rates.find(r=>r.id==='analiticas')?.price || 'Precio a consultar','pastilleros-a-domicilio-zaragoza':'Precio a consultar','ostomias-a-domicilio-zaragoza':data.services?.find(s=>s.id==='sondas')?.price || 'Precio a consultar'};
   const price = prices[service] || basic;
-  const wa = (data.settings?.whatsapp || 'https://wa.me/34641635705')+'?text='+encodeURIComponent('Hola, quisiera información sobre '+item.title.toLowerCase()+'.');
+  const wa = (data.settings?.whatsapp || 'https://wa.me/34747009388')+'?text='+encodeURIComponent('Hola, quisiera información sobre '+item.title.toLowerCase()+'.');
   const phone = data.settings?.phone || '+34 641 63 57 05';
   const imageIds = ['curas','curas','inyectables','analiticas','curas','sondas','inyectables',null];
   const image = data.services?.find(s=>s.id===imageIds[services.indexOf(item)])?.image;
