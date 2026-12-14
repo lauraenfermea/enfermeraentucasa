@@ -236,7 +236,7 @@ export default function SmartContentRenderer({ blocks, fallbackContent }) {
             return (
               <div key={i} style={{ margin: '3rem 0', textAlign: block.align || 'center' }}>
                 <a
-                  href={block.url || 'https://wa.me/34641635705'}
+                  href={block.url || 'https://wa.me/34747009388'}
                   target={block.url?.startsWith('http') ? '_blank' : '_self'}
                   rel="noopener noreferrer"
                   style={{
