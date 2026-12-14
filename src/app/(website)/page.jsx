@@ -113,7 +113,7 @@ export default async function Home() {
     "image": "https://enfermeraentucasa.es/assets/logo.png",
     "@id": "https://enfermeraentucasa.es/#organization",
     "url": seo.canonicalUrl || "https://enfermeraentucasa.es",
-    "telephone": settings.phone || "+34641635705",
+    "telephone": settings.phone || "+34747009388",
     "email": settings.email || "info@enfermeraentucasa.es",
     "priceRange": "$$",
     "address": {
