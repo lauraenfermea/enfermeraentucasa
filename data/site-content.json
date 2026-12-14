@@ -244,6 +244,24 @@
   },
   "reviews": [
     {
+      "id": "carlos-martinez-20261210",
+      "name": "Carlos Martinez",
+      "initial": "C",
+      "avatarBg": "#81c784",
+      "text": "",
+      "rating": 5,
+      "date": "10/12/2026"
+    },
+    {
+      "id": "yakarelys-gonzalez-20261121",
+      "name": "Yakarelys Gonzalez",
+      "initial": "Y",
+      "avatarBg": "#7986cb",
+      "text": "Quiero destacar la atención de Laura, una enfermera encantadora. Ha venido a mi domicilio para administrarme una inyección y no puedo estar más contenta con el trato recibido. Es una chica súper amable, cercana, profesional y transmite muchísima confianza. Da gusto encontrarse con personas así, que hacen su trabajo con tanta simpatía y dedicación.\nLa recomiendo al 100%. ¡Muchísimas gracias, Laura! ❤️",
+      "rating": 5,
+      "date": "21/11/2026"
+    },
+    {
       "id": "gabriel",
       "name": "Gabriel Martínez Contamina",
       "initial": "G",
