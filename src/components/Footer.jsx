@@ -69,7 +69,7 @@ export default function Footer({ settings }) {
             <h4 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '1.5rem', color: '#2c3e40' }}>Ponte en Contacto</h4>
             <p style={{ fontSize: '1.05rem', lineHeight: 1.6, marginBottom: '1.5rem' }}>¿Tienes alguna pregunta? Estamos listos para ayudarte con tus necesidades de salud.</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-              <a href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34641635705"} style={{
+              <a href={settings?.whatsappLink || "https://api.whatsapp.com/send?phone=34747009388"} style={{
                 backgroundColor: 'var(--primary)',
                 color: 'white',
                 padding: '0.8rem 1.5rem',
