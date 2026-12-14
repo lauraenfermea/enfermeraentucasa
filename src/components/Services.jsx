@@ -199,7 +199,7 @@ export default function Services({ title, servicesList, backgroundColor, heading
           </motion.a>
           
           <motion.a 
-            href="https://wa.me/34641635705"
+            href="https://wa.me/34747009388"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05, backgroundColor: 'rgba(139, 154, 145, 0.15)' }}
