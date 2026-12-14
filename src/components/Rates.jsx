@@ -189,7 +189,7 @@ export default function Rates({
 
               <div style={{ position: 'relative', zIndex: 2, marginTop: '1.2rem' }}>
                 <motion.a 
-                  href="https://wa.me/34641635705"
+                  href="https://wa.me/34747009388"
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.02, backgroundColor: '#7a8880' }}
@@ -320,7 +320,7 @@ export default function Rates({
 
             <div style={{ position: 'relative', zIndex: 2, marginTop: '1.2rem', display: 'flex', justifyContent: 'center' }}>
               <motion.a 
-                href="https://wa.me/34641635705"
+                href="https://wa.me/34747009388"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.02, backgroundColor: '#7a8880' }}
@@ -408,7 +408,7 @@ export default function Rates({
 
             <div style={{ position: 'relative', zIndex: 2, marginTop: '1.2rem' }}>
               <motion.a 
-                href="https://wa.me/34641635705"
+                href="https://wa.me/34747009388"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.02, backgroundColor: '#7a8880' }}
