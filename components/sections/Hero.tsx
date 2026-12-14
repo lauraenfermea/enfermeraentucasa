@@ -43,7 +43,7 @@ export default function Hero() {
             <div className="space-y-3 text-lg">
               <p className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-[#4a917a]" /> 
-                <span className="font-medium">Teléfono:</span> +34 641 635 705
+                <span className="font-medium">Teléfono:</span> +34 747 009 388
               </p>
               <p className="flex items-center gap-3 break-all">
                 <Mail className="w-5 h-5 text-[#4a917a]" />
@@ -54,7 +54,7 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-4">
             <Link 
-              href="https://wa.me/34641635705" 
+              href="https://wa.me/34747009388" 
               target="_blank"
               className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 font-medium transition-colors"
             >
