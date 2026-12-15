@@ -5,8 +5,14 @@ import { urlFor } from '../sanity/image';
 export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
   const titleText = heading || "Enfermera a domicilio en Zaragoza";
-  const bodyParagraphs = ["Atención sanitaria profesional en tu hogar.", "Sin esperas ni desplazamientos."];
-
+  const bodyParagraphs = body 
+    ? body.split('\n').filter(p => p.trim() !== '')
+    : [
+        "Atención sanitaria profesional en tu hogar.",
+        "- Sin esperas ni desplazamientos.",
+        "- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar."
+      ];
+  
   let bgImg = "/assets/hero_bg.webp";
   if (bgImage) {
     bgImg = bgImage.startsWith('/') || bgImage.startsWith('http') ? bgImage : `/assets/${bgImage}`;
@@ -42,44 +48,39 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             <h1 className="hero-heading">{titleText}</h1>
 
             {/* Body text */}
-            <div className="hero-body hide-mobile">
+            <div className="hero-body">
               {bodyParagraphs.map((para, i) => (
                 <p key={i}>{para}</p>
               ))}
             </div>
 
-            <div className="hero-mobile-summary show-mobile">
-              <p>Cuidados profesionales de enfermería sin salir de casa.</p>
-              <p>Curas, inyecciones, analíticas, ostomías y cuidados postoperatorios.</p>
-              <p className="hero-mobile-trust">✓ Enfermeras colegiadas<br />✓ Disponibilidad de lunes a domingo</p>
-            </div>
             {/* Contact */}
-            <div className="hero-contact hide-mobile">
+            <div className="hero-contact">
               <p className="hero-help">¿Necesitas ayuda?</p>
               <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
 
             {/* Buttons */}
-            <div className="hero-actions" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.25rem' }}>
+            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.75rem' }}>
               <motion.a
-                href="https://wa.me/34747009388?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20para%20una%20visita%20de%20enfermer%C3%ADa%20a%20domicilio."
+                href="https://wa.me/34747009388"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hero-btn hero-btn-primary"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                <span className="hide-mobile">Contactar por WhatsApp</span><span className="show-mobile">Consultar por WhatsApp</span>
+                Enviar Whatsapp
               </motion.a>
               <motion.a
                 className="hero-btn hero-btn-secondary"
-                href="tel:+34747009388"
+                href="mailto:info@enfermeraentucasa.es"
                 style={{ textDecoration: 'none' }}
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                Llamar al 747 009 388
+                Enviar email
               </motion.a>
             </div>
           </motion.div>
