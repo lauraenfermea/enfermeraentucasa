@@ -5,14 +5,8 @@ import { urlFor } from '../sanity/image';
 export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
   const titleText = heading || "Enfermera a domicilio en Zaragoza";
-  const bodyParagraphs = body 
-    ? body.split('\n').filter(p => p.trim() !== '')
-    : [
-        "Atención sanitaria profesional en tu hogar.",
-        "- Sin esperas ni desplazamientos.",
-        "- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar."
-      ];
-  
+  const bodyParagraphs = ["Cuidados profesionales de enfermería sin salir de casa."];
+
   let bgImg = "/assets/hero_bg.webp";
   if (bgImage) {
     bgImg = bgImage.startsWith('/') || bgImage.startsWith('http') ? bgImage : `/assets/${bgImage}`;
