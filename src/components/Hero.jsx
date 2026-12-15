@@ -5,7 +5,7 @@ import { urlFor } from '../sanity/image';
 export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
   const titleText = heading || "Enfermera a domicilio en Zaragoza";
-  const bodyParagraphs = ["Cuidados profesionales de enfermería sin salir de casa."];
+  const bodyParagraphs = ["Cuidados profesionales de enfermería sin salir de casa.", "Curas, inyecciones, extracciones de sangre, cuidados de ostomías y seguimiento postoperatorio en tu domicilio."];
 
   let bgImg = "/assets/hero_bg.webp";
   if (bgImage) {
