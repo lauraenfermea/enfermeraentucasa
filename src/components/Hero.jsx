@@ -5,14 +5,8 @@ import { urlFor } from '../sanity/image';
 export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
   const titleText = heading || "Enfermera a domicilio en Zaragoza";
-  const bodyParagraphs = body 
-    ? body.split('\n').filter(p => p.trim() !== '')
-    : [
-        "Atención sanitaria profesional en tu hogar.",
-        "- Sin esperas ni desplazamientos.",
-        "- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar."
-      ];
-  
+  const bodyParagraphs = ["Atención sanitaria profesional en tu hogar.", "Sin esperas ni desplazamientos."];
+
   let bgImg = "/assets/hero_bg.webp";
   if (bgImage) {
     bgImg = bgImage.startsWith('/') || bgImage.startsWith('http') ? bgImage : `/assets/${bgImage}`;
@@ -61,7 +55,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             </div>
             {/* Contact */}
             <div className="hero-contact hide-mobile">
-              <p className="hero-help">Cuéntanos qué servicio necesitas y en qué zona de Zaragoza. Te informaremos de la disponibilidad y el precio antes de reservar.</p>
+              <p className="hero-help">¿Necesitas ayuda?</p>
               <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
@@ -76,7 +70,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
               >
-                <span className="hide-mobile">Consultar disponibilidad por WhatsApp</span><span className="show-mobile">Consultar por WhatsApp</span>
+                <span className="hide-mobile">Contactar por WhatsApp</span><span className="show-mobile">Consultar por WhatsApp</span>
               </motion.a>
               <motion.a
                 className="hero-btn hero-btn-secondary"
