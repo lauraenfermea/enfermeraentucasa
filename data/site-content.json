@@ -18,11 +18,11 @@
     "hero": {
       "badgeText": "⭐ Servicio de Enfermería Profesional",
       "heading": "Enfermera a domicilio en Zaragoza",
-      "body": "Curas de heridas, inyecciones, extracciones de sangre, cuidados de ostomías y seguimiento postoperatorio en tu domicilio.\nEnfermeras colegiadas en Zaragoza. Consulta disponibilidad de lunes a domingo.",
-      "primaryCtaText": "Contactar por WhatsApp",
+      "body": "Atención sanitaria profesional en tu hogar.\n- Sin esperas ni desplazamientos.\n- Sin salas de espera y sin estrés; solo cuidados profesionales, personalizados y de calidad en tu hogar.",
+      "primaryCtaText": "Solicitar Atención por WhatsApp",
       "primaryCtaUrl": "https://wa.me/34747009388",
-      "secondaryCtaText": "Llamar al 747 009 388",
-      "secondaryCtaUrl": "tel:+34747009388"
+      "secondaryCtaText": "Enviar email",
+      "secondaryCtaUrl": "mailto:info@enfermeraentucasa.es"
     },
     "featuresBand": [
       {
