@@ -99,10 +99,10 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
               style={{ display: 'flex', width: 'max-content' }}
             >
               {[...Array(4)].flatMap(() => [
-                { text: 'Asistencia personal', icon: 'icon-personal-care.svg' },
-                { text: 'Apoyo emocional', icon: 'icon-emotional-support.svg' },
-                { text: 'Enfermeras cualificadas', icon: 'icon-qualified-nurses.svg' },
-                { text: 'Seguridad del paciente', icon: 'icon-patient-safety.svg' }
+                { text: 'Enfermeras colegiadas', icon: 'icon-qualified-nurses.svg' },
+                { text: 'En tu domicilio, con cita previa', icon: 'icon-emotional-support.svg' },
+                { text: 'Seguridad del paciente', icon: 'icon-patient-safety.svg' },
+                { text: 'Asistencia personal', icon: 'icon-personal-care.svg' }
               ]).map((feature, idx) => (
                 <div
                   key={idx}
