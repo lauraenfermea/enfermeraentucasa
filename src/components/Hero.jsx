@@ -44,23 +44,23 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
             {/* Body text */}
             <div className="hero-body">
               {bodyParagraphs.map((para, i) => (
-                <p key={i}>{para}</p>
+                <p key={i} className={i === 1 ? 'hide-mobile' : undefined}>{para}</p>
               ))}
             </div>
 
-            <a href="https://share.google/jfi2BZwBHaDbi7EFt" target="_blank" rel="noopener noreferrer" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',fontSize:'1rem',fontWeight:600,color:'inherit',textDecoration:'none',marginTop:'0.5rem'}}>Ver opiniones de nuestros pacientes en Google <span aria-hidden="true">↗</span></a>
+            <a className="hero-reviews-link" href="https://share.google/jfi2BZwBHaDbi7EFt" target="_blank" rel="noopener noreferrer" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',fontSize:'1rem',fontWeight:600,color:'inherit',textDecoration:'none',marginTop:'0.5rem'}}>Ver opiniones de nuestros pacientes en Google <span aria-hidden="true">↗</span></a>
 
-            <div style={{marginTop:'0.75rem'}}><a href="/enfermera-a-domicilio-zaragoza" style={{color:'inherit',fontWeight:600,textDecoration:'underline'}}>Más información sobre nuestros cuidados de enfermería →</a></div>
+            <div className="hide-mobile" style={{marginTop:'0.75rem'}}><a href="/enfermera-a-domicilio-zaragoza" style={{color:'inherit',fontWeight:600,textDecoration:'underline'}}>Más información sobre nuestros cuidados de enfermería →</a></div>
 
             {/* Contact */}
-            <div className="hero-contact">
+            <div className="hero-contact hide-mobile">
               <p className="hero-help">¿Necesitas ayuda?</p>
               <p><span className="hero-contact-label">Teléfono:</span> <a href="tel:+34747009388">+34 747 009 388</a></p>
               <p><span className="hero-contact-label">email:</span> <a href="mailto:info@enfermeraentucasa.es">info@enfermeraentucasa.es</a></p>
             </div>
 
             {/* Buttons */}
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.75rem' }}>
+            <div className="hero-actions" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.75rem' }}>
               <motion.a
                 href="https://wa.me/34747009388"
                 target="_blank"
@@ -72,7 +72,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
                 Enviar Whatsapp
               </motion.a>
               <motion.a
-                className="hero-btn hero-btn-secondary"
+                className="hero-btn hero-btn-secondary hide-mobile"
                 href="mailto:info@enfermeraentucasa.es"
                 style={{ textDecoration: 'none' }}
                 whileHover={{ scale: 1.03 }}
@@ -80,6 +80,7 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
               >
                 Enviar email
               </motion.a>
+              <a className="hero-btn hero-btn-secondary hide-desktop" href="tel:+34747009388">Llamar</a>
             </div>
           </motion.div>
         </div>
