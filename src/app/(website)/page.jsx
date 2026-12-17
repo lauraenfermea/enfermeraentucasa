@@ -86,24 +86,12 @@ function mergeBlockWithJson(block, siteContent) {
 
 
 function MobileHome({ data, blocks }) {
-  const links = [
-    ['Curas y heridas','curas-a-domicilio-zaragoza','curas'],
-    ['Inyectables','inyecciones-a-domicilio-zaragoza','inyectables'],
-    ['Extracciones de sangre','analiticas-a-domicilio-zaragoza','analiticas'],
-    ['Sondas y ostomías','ostomias-a-domicilio-zaragoza','sondas'],
-    ['Administración de heparina','heparina-a-domicilio-zaragoza','inyectables'],
-    ['Preparación de pastilleros','pastilleros-a-domicilio-zaragoza','inyectables'],
-    ['Cuidados postoperatorios','cuidados-postoperatorios-zaragoza','curas'],
-    ['Cuidadoras a domicilio','cuidadoras-a-domicilio-zaragoza','cuidadoras']
-  ];
   const reviews = (data?.reviews || []).filter(r => r.text);
   const hero = blocks.find(b => b._type === 'hero');
   return <div className="mobile-home">
     {hero && <PageBuilder blocks={[hero]} />}
-    <section className="mh-section"><h2>Nuestros servicios</h2><div className="mh-grid">
-      {links.map(([label,slug,id]) => <Link className="mh-service" key={slug} href={'/'+slug}>{data?.services?.find(s=>s.id===id)?.image && <img src={data.services.find(s=>s.id===id).image} alt="" loading="lazy"/>}<span>{label} <b aria-hidden="true">›</b></span></Link>)}
-      {(data?.services || []).filter(s=>['constantes','reciennacido','auxilios'].includes(s.id)).map(s=><details className="mh-service" key={s.id}><summary>{s.title}</summary><p>{s.desc}</p><a href="https://wa.me/34747009388">Consultar</a></details>)}
-    </div><Link className="mh-link" href="/enfermera-a-domicilio-zaragoza">Más información sobre nuestros cuidados →</Link></section>
+    <PageBuilder blocks={blocks.filter(b=>b._type === "services")}/>
+
     <section className="mh-section"><div className="mh-trust">{[['icon-qualified-nurses.svg','Enfermeras colegiadas'],['icon-patient-safety.svg','Seguridad del paciente'],['icon-personal-care.svg','Asistencia personal'],['icon-emotional-support.svg','Con cita previa']].map(([icon,label])=><div key={label}><img src={'/assets/'+icon} alt=""/><span>{label}</span></div>)}</div></section>
     <section className="mh-section" id="mobile-rates"><h2>Tarifas y bonos</h2><p>Tarifas orientativas por intervención.</p><div className="mh-panel">{(data?.rates||[]).map(r=><details key={r.id}><summary><span>{r.title}</span><strong>{r.price}</strong></summary><p>{r.desc}</p><ul>{(r.features||[]).map(f=><li key={f}>{f}</li>)}</ul></details>)}</div><details className="mh-panel mh-bonos"><summary>Bonos de heparina</summary>{(data?.bonos||[]).map((b,i)=><div className="mh-bono" key={i}><span>{b.name}</span><strong>{b.price}/sesión · {b.total}</strong></div>)}<p>Consulta las condiciones antes de reservar.</p></details><a className="mh-button" href="https://wa.me/34747009388">Consultar presupuesto</a></section>
     <section className="mh-section"><h2>Lo que opinan nuestros pacientes</h2><div className="mh-reviews" tabIndex={0} aria-label="Reseñas, desliza para ver más">{reviews.map(r=><article key={r.id}><div className="mh-stars" aria-label={r.rating+' de 5 estrellas'}>{'★'.repeat(r.rating||0)}</div><p>{r.text}</p><strong>{r.name}</strong></article>)}</div><a className="mh-link" href="https://share.google/jfi2BZwBHaDbi7EFt">Ver opiniones en Google →</a></section>
