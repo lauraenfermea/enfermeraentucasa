@@ -79,4 +79,15 @@ export const services = [
     "q": "¿Podéis modificar mi tratamiento?",
     "a": "No. La organización se realiza conforme a la prescripción vigente."
   }
+,
+  {
+  "slug": "cuidadoras-a-domicilio-zaragoza",
+  "title": "Cuidadoras a domicilio y acompañamiento hospitalario en Zaragoza",
+  "description": "Atención, compañía y apoyo en el día a día, adaptados a las necesidades de cada persona.",
+  "who": "Personas que necesitan apoyo en su domicilio o durante un ingreso hospitalario.",
+  "care": "Ofrecemos servicios de acompañamiento y asistencia personal adaptados a las necesidades de cada persona.",
+  "price": "Acompañamiento hospitalario desde 12 €/hora. Cuidadoras a domicilio: presupuesto personalizado.",
+  "q": "¿Cuál es la diferencia entre una cuidadora y una enfermera?",
+  "a": "Las cuidadoras ofrecen acompañamiento y apoyo cotidiano no sanitario. Los cuidados sanitarios de enfermería corresponden a profesionales de enfermería."
+}
 ];
