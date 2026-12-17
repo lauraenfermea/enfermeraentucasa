@@ -63,7 +63,7 @@ export const services = [
     "slug": "inyecciones-a-domicilio-zaragoza",
     "title": "Inyecciones a domicilio en Zaragoza",
     "description": "Administración de medicación inyectable prescrita.",
-    "who": "Para pacientes que necesitan inyecciones intramusculares o subcutáneas en su domicilio.",
+    "who": "Para pacientes que necesitan inyecciones intramusculares, subcutáneas o intravenosas en su domicilio.",
     "care": "Revisión de la pauta, administración y valoración de enfermería. Prepara el medicamento y la prescripción con dosis, vía y frecuencia.",
     "price": "Desde 38 € según intervención.",
     "q": "¿Puedo solicitar cualquier inyección?",
