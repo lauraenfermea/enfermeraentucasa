@@ -127,9 +127,12 @@ export default function Services({ title, servicesList, backgroundColor, heading
           {services.map((svc, idx) => {
             const defaultImgName = getDefaultServiceImage(svc.title);
             const imgUrl = resolveImage(svc.image, defaultImgName);
+            const href = /curas y valoración de heridas/i.test(svc.title) ? '/curas-a-domicilio-zaragoza' : /inyectables/i.test(svc.title) ? '/inyecciones-a-domicilio-zaragoza' : /extracciones/i.test(svc.title) ? '/analiticas-a-domicilio-zaragoza' : /ostomías/i.test(svc.title) ? '/ostomias-a-domicilio-zaragoza' : null;
+            const Card = href ? motion.a : motion.div;
 
             return (
-              <motion.div
+              <Card
+                href={href || undefined}
                 key={idx}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -141,7 +144,8 @@ export default function Services({ title, servicesList, backgroundColor, heading
                   overflow: 'hidden',
                   display: 'flex',
                   flexDirection: 'column',
-                  cursor: 'pointer',
+                  cursor: href ? 'pointer' : 'default',
+                  textDecoration: 'none',
                   boxShadow: '0 10px 30px rgba(0,0,0,0.03)'
                 }}
                 whileHover={{ y: -8, boxShadow: '0 20px 40px rgba(0,0,0,0.08)' }}
@@ -165,8 +169,9 @@ export default function Services({ title, servicesList, backgroundColor, heading
                   <p style={{ color: 'var(--text-muted)', lineHeight: 1.6, fontSize: '1.1rem', margin: 0 }}>
                     {svc.desc}
                   </p>
+                  {href && <span style={{alignSelf:'flex-start',marginTop:'auto',paddingTop:'1.25rem'}}><span style={{display:'inline-block',background:'#4A5B52',color:'white',borderRadius:999,padding:'0.7rem 1.2rem',fontWeight:600}}>Más información →</span></span>}
                 </div>
-              </motion.div>
+              </Card>
             );
           })}
         </div>
