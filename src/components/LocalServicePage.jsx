@@ -23,8 +23,9 @@ export default async function ServicePage({params}) {
   const specialist = rates.find(r=>r.id==='especializado')?.price || 'Consultar';
   const prices = {'curas-a-domicilio-zaragoza': 'Curas sencillas: '+basic+'. Curas complejas: '+specialist+'.','analiticas-a-domicilio-zaragoza':rates.find(r=>r.id==='analiticas')?.price || 'Precio a consultar','pastilleros-a-domicilio-zaragoza':'Precio a consultar','ostomias-a-domicilio-zaragoza':data.services?.find(s=>s.id==='sondas')?.price || 'Precio a consultar'};
   const price = prices[service] || basic;
+  const isWound = service === 'curas-a-domicilio-zaragoza';
   const wa = (data.settings?.whatsapp || 'https://wa.me/34747009388')+'?text='+encodeURIComponent('Hola, quisiera información sobre '+item.title.toLowerCase()+'.');
-  const phone = data.settings?.phone || '+34 641 63 57 05';
+  const phone = data.settings?.phone || '+34 747 009 388';
   const imageIds = ['curas','curas','inyectables','analiticas','curas','sondas','inyectables',null];
   const image = data.services?.find(s=>s.id===imageIds[services.indexOf(item)])?.image;
   const card = {background:'var(--white)',borderRadius:24,padding:'clamp(1.25rem,4vw,2.5rem)',boxShadow:'0 10px 30px rgba(0,0,0,.04)'};
@@ -34,16 +35,18 @@ export default async function ServicePage({params}) {
       <div className="container">
         <nav aria-label="Ruta de navegación" style={{marginBottom:'1.5rem'}}><Link href="/" style={{color:'var(--text-main)'}}>Inicio</Link> / Servicios</nav>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,340px),1fr))',gap:'2rem',alignItems:'center'}}>
+          {isWound && image && <img src={image} alt="Cura y valoración de heridas a domicilio" style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
           <div><h1 style={{fontSize:'clamp(2rem,4.5vw,3.2rem)',marginBottom:'1rem'}}>{item.title}</h1>
-          <p style={{fontSize:'1.15rem',marginBottom:'1rem'}}>{item.description}</p>
-          <p style={{marginBottom:'1.5rem'}}>Enfermeras tituladas y colegiadas. Zaragoza centro urbano. Lunes a domingo, de 08:00 a 22:00, previa cita.</p>
+          {!isWound && <p style={{fontSize:'1.15rem',marginBottom:'1rem'}}>{item.description}</p>}
+          {!isWound && <p style={{marginBottom:'1.5rem'}}>Enfermeras tituladas y colegiadas. Zaragoza centro urbano. Lunes a domingo, de 08:00 a 22:00, previa cita.</p>}
           <div style={{display:'flex',flexWrap:'wrap',gap:12}}><a className="btn" style={action} href={wa}>Solicitar cita por WhatsApp</a><a className="btn" style={{background:'white',color:'var(--text-main)',minHeight:48}} href={'tel:'+phone.replace(/\s/g,'')}>Llamar</a></div></div>
-          {image && <img src={image} alt="" style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
+          {!isWound && image && <img src={image} alt="" style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
         </div>
       </div>
     </section>
+    {isWound && <section style={{background:'#eff5f1',padding:'1.25rem 0'}}><div className="container" style={{display:'flex',flexWrap:'wrap',justifyContent:'space-between',gap:'1rem',fontWeight:600}}><span>Enfermeras colegiadas</span><span>Atención personalizada</span><span>Seguridad del paciente</span><span>Con cita previa</span></div></section>}
     <section className="section"><div className="container" style={{maxWidth:1000,display:'grid',gap:'1.5rem'}}>
-      <div style={card}><h2>¿A quién va dirigido?</h2><p style={{marginTop:12}}>{item.who}</p><h2 style={{marginTop:24}}>¿Qué incluye el servicio?</h2><p style={{marginTop:12}}>{item.care}</p></div>
+      {isWound ? <div style={card}><h2>¿En qué consiste?</h2><p style={{marginTop:12}}>Realizamos la valoración y cura de heridas, úlceras por presión, heridas quirúrgicas y heridas crónicas. Controlamos su evolución, adaptamos el tratamiento y realizamos un seguimiento clínico individualizado según las necesidades de cada paciente.</p><h3 style={{marginTop:24}}>Antes de la visita</h3><p style={{marginTop:12}}>Ten a mano el informe de alta o las indicaciones de curas y los apósitos que te hayan pautado.</p></div> : <div style={card}><h2>¿A quién va dirigido?</h2><p style={{marginTop:12}}>{item.who}</p><h2 style={{marginTop:24}}>¿Qué incluye el servicio?</h2><p style={{marginTop:12}}>{item.care}</p></div>}
       <div style={card}><h2>Precio y disponibilidad</h2><p style={{fontSize:'1.2rem',fontWeight:600,margin:'12px 0'}}>{price}</p><p>Confirmamos el presupuesto antes de la visita, según la intervención necesaria.</p><p style={{marginTop:12}}><Link href="/#rates" style={{color:'var(--text-main)'}}>Consultar tarifas y bonos vigentes</Link></p><a className="btn" style={{...action,marginTop:20}} href={wa}>Consultar disponibilidad</a></div>
       <div style={card}><h2>Preguntas frecuentes</h2><h3 style={{marginTop:20}}>{item.q}</h3><p style={{marginTop:8}}>{item.a}</p><h3 style={{marginTop:20}}>¿Atendéis urgencias?</h3><p style={{marginTop:8}}>No somos un servicio de emergencias. Ante una emergencia sanitaria llama al 112.</p></div>
       <div style={card}><h2>Otros servicios de enfermería en Zaragoza</h2><ul style={{listStyle:'none',display:'grid',gap:12,marginTop:20}}>{services.filter(s=>s.slug!==item.slug).map(s=><li key={s.slug}><Link style={{color:'var(--text-main)',display:'block',padding:'8px 0'}} href={'/'+s.slug}>{s.title}</Link></li>)}</ul></div>
