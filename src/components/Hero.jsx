@@ -50,6 +50,8 @@ export default function Hero({ heading, body, backgroundImage, bgImage }) {
 
             <a href="https://share.google/jfi2BZwBHaDbi7EFt" target="_blank" rel="noopener noreferrer" style={{display:'inline-flex',alignItems:'center',gap:'0.5rem',fontSize:'1rem',fontWeight:600,color:'inherit',textDecoration:'none',marginTop:'0.5rem'}}>Ver opiniones de nuestros pacientes en Google <span aria-hidden="true">↗</span></a>
 
+            <div style={{marginTop:'0.75rem'}}><a href="/enfermera-a-domicilio-zaragoza" style={{color:'inherit',fontWeight:600,textDecoration:'underline'}}>Más información sobre nuestros cuidados de enfermería →</a></div>
+
             {/* Contact */}
             <div className="hero-contact">
               <p className="hero-help">¿Necesitas ayuda?</p>
