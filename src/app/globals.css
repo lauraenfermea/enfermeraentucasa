@@ -689,3 +689,53 @@ h1, h2, h3, h4 {
   .hero-wrapper .hero-actions { order: 1; margin-top: .5rem !important; }
   .hero-wrapper .hero-body { margin-bottom: .4rem !important; }
 }
+
+.mobile-home { display:none; }
+.desktop-home { display:contents; }
+@media (max-width:768px) {
+ .desktop-home { display:none; }
+ .mobile-home { display:block; background:#fafbf8; color:#263e34; }
+ .mobile-home .hero-content { background:#edf2eb; text-align:center; }
+ .mobile-home .hero-heading { color:#263e34!important; }
+ .mobile-home .hero-reviews-link { justify-content:center; }
+ .mobile-home .hero-actions .hero-btn { border-radius:999px; }
+ .mh-section { padding:1.35rem 1rem; }
+ .mh-section h2, .mobile-home #faq h2, .mobile-home #quienes-somos h2 { font-size:1.5rem!important; font-weight:650!important; line-height:1.2; margin:0 0 1rem!important; color:#263e34!important; }
+ .mh-section p { font-size:.94rem; line-height:1.55; }
+ .mh-grid,.mh-trust { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+ .mh-service { display:block; min-width:0; background:white; border:1px solid #e4e9e1; border-radius:14px; overflow:hidden; color:#263e34; text-decoration:none; font-size:.94rem; font-weight:600; }
+ .mh-service img { display:block; width:100%; height:86px; object-fit:cover; }
+ .mh-service span,.mh-service summary { display:block; padding:.75rem; }
+ .mh-service b { float:right; }
+ .mh-service p,.mh-service a { padding:0 .75rem; font-weight:400; }
+ .mh-trust { background:#e9efe6; padding:1rem; border-radius:16px; }
+ .mh-trust div { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.45rem; padding:.5rem; font-size:.9rem; }
+ .mh-trust img { width:32px; height:32px; }
+ .mh-panel,.mh-reviews article { background:white; border:1px solid #e4e9e1; border-radius:14px; padding:.85rem; }
+ .mh-panel details+details { border-top:1px solid #e4e9e1; }
+ .mh-panel summary { cursor:pointer; padding:.8rem 0; font-size:.95rem; }
+ .mh-panel details summary { display:flex; justify-content:space-between; align-items:center; gap:.6rem; }
+ .mh-panel summary strong { text-align:right; font-size:.85rem; max-width:48%; }
+ .mh-panel details[open] summary { border-bottom:1px solid #e4e9e1; }
+ .mh-panel ul { padding-left:1.2rem; font-size:.9rem; }
+ .mh-bonos { margin-top:.75rem; }
+ .mh-bono { display:flex; justify-content:space-between; gap:.5rem; padding:.5rem 0; font-size:.85rem; }
+ .mh-button,.mh-link { display:block; text-align:center; text-decoration:none; font-weight:600; padding:.8rem; margin-top:.75rem; border-radius:999px; }
+ .mh-button { background:#466b59; color:white; }
+ .mh-link { background:#e9efe6; color:#263e34; font-size:.9rem; }
+ .mh-reviews { display:flex; gap:.75rem; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:.5rem; }
+ .mh-reviews article { flex:0 0 90%; scroll-snap-align:start; min-width:0; }
+ .mh-stars { color:#a66b0a; letter-spacing:.12em; }
+ .mh-contact { background:#466b59; color:white; border-radius:18px; padding:1.25rem; text-align:center; }
+ .mh-contact h2 { color:white!important; }
+ .mh-contact .mh-button { background:white; color:#263e34; }
+ .mh-contact .mh-outline { background:transparent; color:white; border:1px solid white; }
+ .mobile-home #quienes-somos,.mobile-home #faq { padding:1.35rem 0!important; }
+ .mobile-home #quienes-somos .container,.mobile-home #faq .container { padding:0 1rem!important; }
+ .mobile-home #quienes-somos .container>div:nth-child(2) { grid-template-columns:minmax(0,1fr)!important; gap:1.2rem!important; }
+ .mobile-home #quienes-somos .container>div:nth-child(2)>div:first-child { flex-wrap:nowrap!important; gap:1rem!important; }
+ .mobile-home #quienes-somos .container>div:nth-child(2)>div:first-child>div { min-width:0; flex:1 1 0!important; }
+ .mobile-home #quienes-somos .container>div:nth-child(2)>div:last-child>div { padding:1rem!important; gap:.75rem!important; }
+ .mobile-home #faq button { padding:1rem!important; font-size:1rem!important; }
+ .mobile-home #faq .container>div>div { border-radius:12px!important; }
+}
