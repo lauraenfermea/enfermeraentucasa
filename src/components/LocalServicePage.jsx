@@ -39,7 +39,7 @@ export default async function ServicePage({params}) {
           {(isWound || isCaregiver) && image && <img src={image} alt={item.title} style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
           <div><h1 style={{fontSize:'clamp(2rem,4.5vw,3.2rem)',marginBottom:'1rem'}}>{item.title}</h1>
           {!isWound && <p style={{fontSize:'1.15rem',marginBottom:'1rem'}}>{item.description}</p>}
-          {!isWound && !isCaregiver && <p style={{marginBottom:'1.5rem'}}>Enfermeras tituladas y colegiadas. Zaragoza centro urbano. Lunes a domingo, de 08:00 a 22:00, previa cita.</p>}
+          {!isWound && !isCaregiver && <p style={{marginBottom:'1.5rem'}}>{service === 'inyecciones-a-domicilio-zaragoza' ? 'Enfermeras tituladas y colegiadas. Zaragoza. Amplia disponibilidad, previa cita.' : 'Enfermeras tituladas y colegiadas. Zaragoza centro urbano. Lunes a domingo, de 08:00 a 22:00, previa cita.'}</p>}
           <div style={{display:'flex',flexWrap:'wrap',gap:12}}><a className="btn" style={action} href={wa}>Solicitar cita por WhatsApp</a><a className="btn" style={{background:'white',color:'var(--text-main)',minHeight:48}} href={'tel:'+phone.replace(/\s/g,'')}>Llamar</a></div></div>
           {!isWound && !isCaregiver && image && <img src={image} alt="" style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
         </div>
