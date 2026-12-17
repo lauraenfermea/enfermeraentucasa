@@ -127,7 +127,7 @@ export default function Services({ title, servicesList, backgroundColor, heading
           {services.map((svc, idx) => {
             const defaultImgName = getDefaultServiceImage(svc.title);
             const imgUrl = resolveImage(svc.image, defaultImgName);
-            const href = /curas y valoración de heridas/i.test(svc.title) ? '/curas-a-domicilio-zaragoza' : /inyectables/i.test(svc.title) ? '/inyecciones-a-domicilio-zaragoza' : /extracciones/i.test(svc.title) ? '/analiticas-a-domicilio-zaragoza' : /ostomías/i.test(svc.title) ? '/ostomias-a-domicilio-zaragoza' : null;
+            const href = /cuidadoras/i.test(svc.title) ? '/cuidadoras-a-domicilio-zaragoza' : /curas y valoración de heridas/i.test(svc.title) ? '/curas-a-domicilio-zaragoza' : /inyectables/i.test(svc.title) ? '/inyecciones-a-domicilio-zaragoza' : /extracciones/i.test(svc.title) ? '/analiticas-a-domicilio-zaragoza' : /ostomías/i.test(svc.title) ? '/ostomias-a-domicilio-zaragoza' : null;
             const related = href === '/curas-a-domicilio-zaragoza' ? [['/cuidados-postoperatorios-zaragoza','Cuidados postoperatorios']] : href === '/inyecciones-a-domicilio-zaragoza' ? [['/heparina-a-domicilio-zaragoza','Administración de heparina'],['/pastilleros-a-domicilio-zaragoza','Preparación de pastilleros']] : [];
             const Card = href ? motion.a : motion.div;
 
