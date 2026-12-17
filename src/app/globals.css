@@ -678,3 +678,14 @@ h1, h2, h3, h4 {
   .hero-actions .hero-btn-secondary { border-color: #527365; color: #385b4c; }
   body:has(.hero-wrapper) .whatsapp-float { display: none; }
 }
+
+/* Compact mobile homepage hero; desktop unchanged */
+@media (max-width: 768px) {
+  .hero-wrapper .hero-video-container { position: relative; inset: auto; height: clamp(150px, 43vw, 230px); flex-shrink: 0; }
+  .hero-wrapper .hero-overlay { display: none !important; }
+  .hero-wrapper .hero-content { width: 100%; padding: 1.15rem 1rem 1.35rem; }
+  .hero-wrapper .hero-content > div { display: flex; flex-direction: column; }
+  .hero-wrapper .hero-reviews-link { order: 2; font-size: .88rem !important; margin-top: .9rem !important; }
+  .hero-wrapper .hero-actions { order: 1; margin-top: .5rem !important; }
+  .hero-wrapper .hero-body { margin-bottom: .4rem !important; }
+}
