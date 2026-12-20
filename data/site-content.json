@@ -89,9 +89,9 @@
     {
       "id": "cuidadoras",
       "title": "Servicio de cuidadoras a domicilio",
-      "desc": "Acompañamiento y cuidados a domicilio para personas que necesitan apoyo en su día a día. Contamos con cuidadoras para ayudar en las actividades diarias y ofrecer compañía y atención en el hogar, de forma puntual o continuada. Acompañamiento hospitalario desde 12 €/h.",
+      "desc": "Acompañamiento y cuidados a domicilio para personas que necesitan apoyo en su día a día. Contamos con cuidadoras para ayudar en las actividades diarias y ofrecer compañía y atención en el hogar, de forma puntual o continuada. Acompañamiento hospitalario: 12 €/h diurno · 13 €/h nocturno.",
       "image": "/assets/damil.jpeg",
-      "price": "Domicilio: presupuesto personalizado"
+      "price": "Domicilio: 14 €/h diurno · 15 €/h nocturno"
     },
     {
       "id": "constantes",
@@ -164,8 +164,8 @@
     {
       "id": "cuidadoras",
       "title": "Servicio de cuidadoras a domicilio",
-      "price": "Domicilio: presupuesto personalizado",
-      "desc": "Acompañamiento y cuidados a domicilio para personas que necesitan apoyo en su día a día (mínimo 2h). Acompañamiento hospitalario desde 12 €/h.",
+      "price": "Domicilio: 14 €/h diurno · 15 €/h nocturno",
+      "desc": "Acompañamiento y cuidados a domicilio para personas que necesitan apoyo en su día a día (mínimo 2h). Acompañamiento hospitalario: 12 €/h diurno · 13 €/h nocturno.",
       "features": [
         "Apoyo en actividades diarias",
         "Compañía y atención en el hogar",
