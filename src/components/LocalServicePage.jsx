@@ -5,13 +5,26 @@ import fs from 'fs';
 import path from 'path';
 import WebsiteLayout from '../app/(website)/layout';
 
+const seoByService = {
+  "analiticas-a-domicilio-zaragoza": {
+    "title": "Analíticas y extracciones de sangre a domicilio en Zaragoza",
+    "description": "Enfermeras colegiadas realizan extracciones de sangre a domicilio en Zaragoza y recogen las muestras según los requisitos de tu laboratorio. Pide cita."
+  },
+  "inyecciones-a-domicilio-zaragoza": {
+    "title": "Inyecciones a domicilio en Zaragoza | Enfermeras",
+    "description": "Enfermeras colegiadas administran inyecciones intramusculares, subcutáneas e intravenosas a domicilio en Zaragoza, con prescripción médica. Pide cita."
+  }
+};
+
 export async function serviceMetadata({params}) {
   const {service} = await params;
   const item = services.find(s => s.slug === service);
   if (!item) return {};
-  const description = item.description + ' Consulta disponibilidad en Enfermera en tu casa.';
+  const seo = seoByService[item.slug];
+  const title = seo?.title ?? (item.title + ' | Enfermera en tu casa');
+  const description = seo?.description ?? (item.description + ' Consulta disponibilidad en Enfermera en tu casa.');
   const url = 'https://enfermeraentucasa.es/' + item.slug;
-  return {title: item.title + ' | Enfermera en tu casa', description, alternates: {canonical: url}, openGraph:{title:item.title,description,url,locale:'es_ES',type:'website'}, robots: {index: true, follow: true}};
+  return {title, description, alternates: {canonical: url}, openGraph:{title:seo?.title ?? item.title,description,url,locale:'es_ES',type:'website'}, robots: {index: true, follow: true}};
 }
 export default async function ServicePage({params}) {
   const {service} = await params;
