@@ -18,6 +18,7 @@ function getLocalBlogs() {
 export const metadata = {
   title: 'Blog y Artículos | Enfermera en tu Casa',
   description: 'Descubre consejos, guías y noticias sobre el cuidado de la salud en el hogar.',
+  alternates: { canonical: 'https://enfermeraentucasa.es/blog' },
 };
 
 export default async function BlogListPage() {
