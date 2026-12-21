@@ -8,6 +8,7 @@ import PageBuilder from '../../components/PageBuilder';
 import FeaturesBand from '../../components/FeaturesBand';
 import MapSection from '../../components/MapSection';
 import intro from './desktop-intro.module.css';
+import DesktopTrustMarquee from '../../components/DesktopTrustMarquee';
 
 // Load local JSON content (from custom admin panel)
 function getSiteContent() {
@@ -102,13 +103,6 @@ function MobileHome({ data, blocks }) {
   </div>;
 }
 
-const desktopTrustItems = [
-  ['icon-qualified-nurses.svg', 'Enfermeras colegiadas'],
-  ['icon-patient-safety.svg', 'Seguridad del paciente'],
-  ['icon-personal-care.svg', 'Asistencia personal'],
-  ['icon-emotional-support.svg', 'Con cita previa'],
-];
-
 function DesktopIntro({ hero, settings }) {
   return (
     <section className={intro.intro} aria-labelledby="desktop-intro-title">
@@ -133,14 +127,9 @@ function DesktopIntro({ hero, settings }) {
             <img src="/assets/laura-y-karen-portada.webp" alt="Laura y Karen, enfermeras de Enfermera en tu casa" />
           </div>
         </div>
-        <ul className={intro.trust}>
-          {desktopTrustItems.map(([icon, label]) => (
-            <li key={label}>
-              <img src={`/assets/${icon}`} alt="" />
-              {label}
-            </li>
-          ))}
-        </ul>
+      </div>
+      <div className={intro.trust}>
+        <DesktopTrustMarquee />
       </div>
     </section>
   );
