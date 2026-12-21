@@ -7,6 +7,7 @@ import { getClient } from '../../sanity/client';
 import PageBuilder from '../../components/PageBuilder';
 import FeaturesBand from '../../components/FeaturesBand';
 import MapSection from '../../components/MapSection';
+import intro from './desktop-intro.module.css';
 
 // Load local JSON content (from custom admin panel)
 function getSiteContent() {
@@ -101,6 +102,50 @@ function MobileHome({ data, blocks }) {
   </div>;
 }
 
+const desktopTrustItems = [
+  ['icon-qualified-nurses.svg', 'Enfermeras colegiadas'],
+  ['icon-patient-safety.svg', 'Seguridad del paciente'],
+  ['icon-personal-care.svg', 'Asistencia personal'],
+  ['icon-emotional-support.svg', 'Con cita previa'],
+];
+
+function DesktopIntro({ hero, settings }) {
+  return (
+    <section className={intro.intro} aria-labelledby="desktop-intro-title">
+      <div className={intro.inner}>
+        <div className={intro.split}>
+          <div>
+            <p className={intro.kicker}>Enfermera en tu casa</p>
+            <h1 className={intro.title} id="desktop-intro-title">{hero.heading || 'Enfermera a domicilio en Zaragoza'}</h1>
+            <p className={intro.lead}>Cuidados profesionales de enfermería sin salir de casa.</p>
+            <p className={intro.body}>Curas, inyecciones, extracciones de sangre, cuidados de ostomías y seguimiento postoperatorio en tu domicilio.</p>
+            <div className={intro.actions}>
+              <a className={intro.primary} href={hero.primaryCtaUrl || 'https://wa.me/34747009388'} target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+              <a className={intro.secondary} href={`tel:${(settings.phone || '+34747009388').replace(/[^+\d]/g, '')}`}>Llamar</a>
+            </div>
+            <div className={intro.links}>
+              <a href="https://share.google/jfi2BZwBHaDbi7EFt" target="_blank" rel="noopener noreferrer">Opiniones en Google <span aria-hidden="true">↗</span></a>
+              <Link href="/enfermera-a-domicilio-zaragoza">Nuestros cuidados</Link>
+              <a href={hero.secondaryCtaUrl || 'mailto:info@enfermeraentucasa.es'}>Enviar email</a>
+            </div>
+          </div>
+          <div className={intro.photo}>
+            <img src="/assets/laura-y-karen-portada.webp" alt="Laura y Karen, enfermeras de Enfermera en tu casa" />
+          </div>
+        </div>
+        <ul className={intro.trust}>
+          {desktopTrustItems.map(([icon, label]) => (
+            <li key={label}>
+              <img src={`/assets/${icon}`} alt="" />
+              {label}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 export default async function Home() {
   const isDraftMode = (await draftMode()).isEnabled;
   const siteContent = getSiteContent();
@@ -185,8 +230,7 @@ export default async function Home() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <MobileHome data={siteContent} blocks={defaultBlocks} />
         <div className="desktop-home">
-        <PageBuilder blocks={[heroBlock]} />
-        <FeaturesBand items={siteContent?.homePage?.featuresBand} />
+        <DesktopIntro hero={heroBlock} settings={settings} />
         <PageBuilder blocks={rest} />
         <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>
         <MapSection {...(siteContent?.homePage?.mapSection || {})} />
@@ -211,8 +255,7 @@ export default async function Home() {
         <MobileHome data={siteContent} blocks={allBlocks} />
         <div className="desktop-home">
         <PageBuilder blocks={beforeHero} />
-        <PageBuilder blocks={[heroBlock]} />
-        <FeaturesBand items={siteContent?.homePage?.featuresBand} />
+        <DesktopIntro hero={heroBlock} settings={settings} />
         <PageBuilder blocks={afterHero} />
         <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>
         <MapSection {...(siteContent?.homePage?.mapSection || {})} />
