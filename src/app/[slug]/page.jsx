@@ -63,7 +63,8 @@ export async function generateStaticParams() {
 
   try {
     const pages = await client.fetch(`*[_type == "page" && defined(slug.current)]{ "slug": slug.current }`);
-    const sanitySlugs = pages.map((page) => ({ slug: page.slug }));
+    // Do not prerender CMS slugs over the dedicated contact route or the home redirect.
+    const sanitySlugs = pages.filter((page) => !['contact', 'home'].includes(page.slug)).map((page) => ({ slug: page.slug }));
     return [...new Set([...localSlugs, ...sanitySlugs].map(p => p.slug))].map(slug => ({slug}));
   } catch {
     return localSlugs;

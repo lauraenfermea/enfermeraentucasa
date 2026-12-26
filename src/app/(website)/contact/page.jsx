@@ -17,7 +17,7 @@ export default function ContactPage() {
         <div style={{ display: 'flex', gap: '2rem', justifyContent: 'center', flexWrap: 'wrap' }}>
           {/* Card 1: Address */}
           <a 
-            href="https://share.google/jfi2BZwBHaDbi7EFt" 
+            href="https://wa.me/34747009388"
             target="_blank" 
             rel="noopener noreferrer" 
             style={{ 
@@ -48,9 +48,9 @@ export default function ContactPage() {
             <div style={{ width: '60px', height: '60px', borderRadius: '50%', backgroundColor: 'rgba(92, 121, 123, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1.5rem' }}>
               <MapPin size={28} color="var(--primary)" />
             </div>
-            <h3 style={{ fontSize: '1.4rem', fontWeight: '700', marginBottom: '0.75rem', color: '#2c3e40' }}>Ubicación</h3>
+            <h3 style={{ fontSize: '1.4rem', fontWeight: '700', marginBottom: '0.75rem', color: '#2c3e40' }}>Zona de atención</h3>
             <p style={{ color: '#4a5f62', margin: 0, textAlign: 'center', fontSize: '1.05rem' }}>Zaragoza, España</p>
-            <span style={{ fontSize: '0.9rem', color: 'var(--primary)', marginTop: '1rem', fontWeight: '600' }}>Ver en Google Maps →</span>
+            <span style={{ fontSize: '0.9rem', color: 'var(--primary)', marginTop: '1rem', fontWeight: '600' }}>Consultar cobertura →</span>
           </a>
 
           {/* Card 2: Email */}

@@ -140,7 +140,9 @@ export default function Team({ title, subtitle, teamMembers, bio, backgroundColo
                       zIndex: 1
                     }}>
                       <img 
-                        src={imgUrl} 
+                        src={imgUrl}
+                        loading="lazy"
+                        decoding="async"
                         alt={member.name} 
                         style={{ width: '100%', height: '100%', objectFit: 'cover' }} 
                       />

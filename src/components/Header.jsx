@@ -54,7 +54,9 @@ export default function Header({ settings }) {
         >
           <Link href="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
             <img 
-              src="/assets/logo.png" 
+              src="/assets/logo-header.webp"
+              width={84}
+              height={84}
               alt={settings?.title || "Nursing Care Logo"} 
               style={{ 
                 height: scrolled ? '68px' : '84px', 

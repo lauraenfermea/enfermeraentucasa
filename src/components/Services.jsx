@@ -156,7 +156,9 @@ export default function Services({ title, servicesList, backgroundColor, heading
                 {/* Service Image */}
                 <div style={{ width: '100%', height: '240px', overflow: 'hidden' }}>
                   <motion.img 
-                    src={imgUrl} 
+                    src={imgUrl}
+                    loading="lazy"
+                    decoding="async"
                     alt={svc.title} 
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                     whileHover={{ scale: 1.05 }}
