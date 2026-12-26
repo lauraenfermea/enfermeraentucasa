@@ -5,7 +5,8 @@ import Link from 'next/link';
 export default function Footer({ settings }) {
   const email = settings?.email || "info@enfermeraentucasa.es";
   const location = settings?.location || "Zaragoza";
-  const mapsUrl = settings?.googleMapsUrl || "https://share.google/jfi2BZwBHaDbi7EFt";
+  const mapsUrl = "https://share.google/jfi2BZwBHaDbi7EFt";
+  const coverageUrl = settings?.whatsappLink || "https://wa.me/34747009388";
   const phone = settings?.phoneNumber || "+34 747 009 388";
   const phoneClean = phone.replace(/\s+/g, '');
 
@@ -24,7 +25,7 @@ export default function Footer({ settings }) {
             <h4 style={{ fontSize: '1.9rem', fontWeight: 700, marginBottom: '1.75rem', color: '#2c3e40' }}>Información de Contacto</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.75rem' }}>
               <a 
-                href={mapsUrl} 
+                href={coverageUrl}
                 target="_blank" 
                 rel="noopener noreferrer" 
                 style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', textDecoration: 'none', cursor: 'pointer', transition: 'opacity 0.2s' }}
@@ -33,7 +34,7 @@ export default function Footer({ settings }) {
               >
                 <MapPin size={38} color="var(--primary)" style={{ flexShrink: 0 }} />
                 <div>
-                  <div style={{ fontWeight: 600, color: '#2c3e40', fontSize: '1.5rem' }}>Ubicación</div>
+                  <div style={{ fontWeight: 600, color: '#2c3e40', fontSize: '1.5rem' }}>Zona de atención</div>
                   <div style={{ fontSize: '1.25rem', color: '#4a5f62', marginTop: '2px' }}>{location}</div>
                 </div>
               </a>
@@ -98,7 +99,7 @@ export default function Footer({ settings }) {
               onMouseOver={(e) => { e.target.style.backgroundColor = 'var(--primary)'; e.target.style.color = 'white'; }}
               onMouseOut={(e) => { e.target.style.backgroundColor = 'transparent'; e.target.style.color = 'var(--primary)'; }}
               >
-                Ubicación en Google Maps
+                Ver ficha y reseñas en Google
               </a>
             </div>
           </div>

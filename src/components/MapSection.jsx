@@ -48,14 +48,14 @@ export default function MapSection({ title, subtitle, address, embedUrl, mapsUrl
               transition: 'all 0.2s ease',
             }}
           >
-            ⭐ Ver en Google Maps
+            ⭐ Ver ficha y reseñas en Google
           </a>
         </div>
       </div>
 
       {/* Embedded Google Map */}
       <div style={{ width: '100%', height: 'auto', position: 'relative', overflow: 'hidden', boxShadow: 'inset 0 10px 20px rgba(0,0,0,0.03)' }}>
-        <div style={{padding:"2rem",textAlign:"center"}}><a href={directMapsUrl} target="_blank" rel="noopener noreferrer">Abrir mapa externo en Google Maps</a></div>
+        <div style={{padding:"2rem",textAlign:"center"}}><a href="https://wa.me/34747009388" target="_blank" rel="noopener noreferrer">Consultar cobertura por WhatsApp</a></div>
       </div>
     </section>
   );

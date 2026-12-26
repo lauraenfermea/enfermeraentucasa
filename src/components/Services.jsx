@@ -128,7 +128,7 @@ export default function Services({ title, servicesList, backgroundColor, heading
             const defaultImgName = getDefaultServiceImage(svc.title);
             const imgUrl = resolveImage(svc.image, defaultImgName);
             const href = /cuidadoras/i.test(svc.title) ? '/cuidadoras-a-domicilio-zaragoza' : /curas y valoración de heridas/i.test(svc.title) ? '/curas-a-domicilio-zaragoza' : /inyectables/i.test(svc.title) ? '/inyecciones-a-domicilio-zaragoza' : /extracciones/i.test(svc.title) ? '/analiticas-a-domicilio-zaragoza' : /ostomías/i.test(svc.title) ? '/ostomias-a-domicilio-zaragoza' : null;
-            const related = href === '/curas-a-domicilio-zaragoza' ? [['/cuidados-postoperatorios-zaragoza','Cuidados postoperatorios']] : href === '/inyecciones-a-domicilio-zaragoza' ? [['/heparina-a-domicilio-zaragoza','Administración de heparina'],['/pastilleros-a-domicilio-zaragoza','Preparación de pastilleros']] : [];
+            const related = href === '/curas-a-domicilio-zaragoza' ? [['/cuidados-postoperatorios-zaragoza','Cuidados postoperatorios']] : href === '/inyecciones-a-domicilio-zaragoza' ? [['/heparina-a-domicilio-zaragoza','Administración de heparina'],['/pastilleros-a-domicilio-zaragoza','Preparación de pastilleros']] : href === '/ostomias-a-domicilio-zaragoza' ? [['/contact','Consultar por sondas o drenajes']] : [];
             const Card = href ? motion.a : motion.div;
 
             return (
@@ -172,7 +172,7 @@ export default function Services({ title, servicesList, backgroundColor, heading
                   <p style={{ color: 'var(--text-muted)', lineHeight: 1.6, fontSize: '1.1rem', margin: 0 }}>
                     {svc.desc}
                   </p>
-                  {href && <span style={{alignSelf:'flex-start',marginTop:'auto',paddingTop:'1.25rem'}}><span style={{display:'inline-block',background:'#4A5B52',color:'white',borderRadius:999,padding:'0.7rem 1.2rem',fontWeight:600}}>Más información →</span></span>}
+                  {href && <span style={{alignSelf:'flex-start',marginTop:'auto',paddingTop:'1.25rem'}}><span style={{display:'inline-block',background:'#4A5B52',color:'white',borderRadius:999,padding:'0.7rem 1.2rem',fontWeight:600}}>{href === '/ostomias-a-domicilio-zaragoza' ? 'Ver cuidados de ostomías →' : 'Más información →'}</span></span>}
                 </div>
               </Card>
               {related.length > 0 && <div style={{display:'flex',flexWrap:'wrap',gap:'0.5rem',padding:'0 0.5rem'}}>{related.map(([url,label]) => <a key={url} href={url} style={{color:'#354b40',fontWeight:600,textDecoration:'underline',padding:'0.4rem 0'}}>{label} →</a>)}</div>}
