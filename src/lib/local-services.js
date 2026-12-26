@@ -2,7 +2,7 @@ export const services = [
   {
     "slug": "enfermera-a-domicilio-zaragoza",
     "title": "Enfermera a domicilio en Zaragoza",
-    "description": "Cuidados profesionales de enfermería sin desplazarte de casa.",
+    "description": "Si buscas una enfermera particular en Zaragoza, te explicamos cómo solicitar una visita de enfermería a domicilio.",
     "who": "Visitas para personas que necesitan cuidados tras un alta, seguimiento de una herida o administración de medicación.",
     "care": "Curas, inyectables, control de constantes y valoración de necesidades. Antes de la visita, prepara las indicaciones médicas disponibles y comunica qué tipo de cuidado necesitas.",
     "price": "Desde 38 € según intervención.",

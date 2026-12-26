@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { services } from '../lib/local-services';
+import { absoluteUrl, BUSINESS_NAME, jsonLdString, serviceStructuredData } from '../lib/site-seo';
 import fs from 'fs';
 import path from 'path';
 import WebsiteLayout from '../app/(website)/layout';
@@ -10,7 +11,7 @@ const visitGuideTitle = 'Cómo pedir una visita de enfermería a domicilio en Za
 const seoByService = {
   "enfermera-a-domicilio-zaragoza": {
     title: visitGuideTitle,
-    description: 'Cómo contactar, qué información preparar y cómo confirmar una visita de enfermería a domicilio en Zaragoza con Enfermera en tu casa.'
+    description: 'Si buscas una enfermera particular en Zaragoza, descubre cómo solicitar una visita a domicilio, qué preparar y cómo confirmar la cita.'
   },
   "analiticas-a-domicilio-zaragoza": {
     "title": "Analíticas y extracciones de sangre a domicilio en Zaragoza",
@@ -19,6 +20,30 @@ const seoByService = {
   "inyecciones-a-domicilio-zaragoza": {
     "title": "Inyecciones a domicilio en Zaragoza | Enfermeras",
     "description": "Enfermeras colegiadas administran inyecciones intramusculares, subcutáneas e intravenosas a domicilio en Zaragoza, con prescripción médica. Pide cita."
+  },
+  'curas-a-domicilio-zaragoza': {
+    title: 'Curas de heridas y úlceras a domicilio en Zaragoza',
+    description: 'Curas de heridas quirúrgicas, crónicas y úlceras por presión a domicilio en Zaragoza. Valoración y seguimiento por enfermeras colegiadas, con cita previa.'
+  },
+  'heparina-a-domicilio-zaragoza': {
+    title: 'Administración de heparina a domicilio en Zaragoza',
+    description: 'Administración subcutánea de heparina según prescripción médica en tu domicilio en Zaragoza. Consulta disponibilidad y condiciones de las visitas.'
+  },
+  'cuidados-postoperatorios-zaragoza': {
+    title: 'Cuidados postoperatorios a domicilio en Zaragoza',
+    description: 'Cuidados de enfermería tras una operación en Zaragoza: curas, retirada de puntos o grapas cuando esté indicada y seguimiento según el alta.'
+  },
+  'ostomias-a-domicilio-zaragoza': {
+    title: 'Cuidados de ostomías a domicilio en Zaragoza',
+    description: 'Cuidados del estoma y la piel periestomal, cambio de dispositivos y educación para el autocuidado en tu domicilio en Zaragoza, con cita previa.'
+  },
+  'pastilleros-a-domicilio-zaragoza': {
+    title: 'Preparación de pastilleros a domicilio en Zaragoza',
+    description: 'Organización semanal de la medicación en pastilleros a domicilio en Zaragoza, conforme a la prescripción vigente. Consulta disponibilidad.'
+  },
+  'cuidadoras-a-domicilio-zaragoza': {
+    title: 'Cuidadoras a domicilio y acompañamiento hospitalario en Zaragoza | Enfermera en tu casa',
+    description: 'Acompañamiento y asistencia personal no sanitaria a domicilio o durante ingresos hospitalarios en Zaragoza. Consulta disponibilidad.'
   }
 };
 
@@ -29,13 +54,15 @@ export async function serviceMetadata({params}) {
   const seo = seoByService[item.slug];
   const title = seo?.title ?? (item.title + ' | Enfermera en tu casa');
   const description = seo?.description ?? (item.description + ' Consulta disponibilidad en Enfermera en tu casa.');
-  const url = 'https://enfermeraentucasa.es/' + item.slug;
-  return {title, description, alternates: {canonical: url}, openGraph:{title:seo?.title ?? item.title,description,url,locale:'es_ES',type:'website'}, robots: {index: true, follow: true}};
+  const url = absoluteUrl('/' + item.slug);
+  return {title, description, alternates: {canonical: url}, openGraph:{title,description,url,siteName:BUSINESS_NAME,locale:'es_ES',type:'website',images:[absoluteUrl('/assets/hero_bg.webp')]}, robots: {index: true, follow: true}};
 }
 export default async function ServicePage({params}) {
   const {service} = await params;
   const item = services.find(s => s.slug === service);
   if (!item) notFound();
+  const metadata = await serviceMetadata({params: {service}});
+  const jsonLd = serviceStructuredData(item, metadata);
   const data = JSON.parse(fs.readFileSync(path.join(process.cwd(),'data','site-content.json'),'utf8'));
   const rates = data.rates || [];
   const basic = rates.find(r=>r.id==='basico')?.price || 'Consultar';
@@ -52,10 +79,17 @@ export default async function ServicePage({params}) {
   const image = data.services?.find(s=>s.id===(isCaregiver ? 'cuidadoras' : imageIds[services.indexOf(item)]))?.image;
   const card = {background:'var(--white)',borderRadius:24,padding:'clamp(1.25rem,4vw,2.5rem)',boxShadow:'0 10px 30px rgba(0,0,0,.04)'};
   const action = {minHeight:48,textAlign:'center',background:'#4A5F62',color:'white'};
+  const guideLinks = {
+    'curas-a-domicilio-zaragoza': ['/blog/cuidados-en-casa-despues-alta-hospitalaria', 'Cuidados en casa después de un alta hospitalaria'],
+    'cuidados-postoperatorios-zaragoza': ['/blog/cuidados-en-casa-despues-alta-hospitalaria', 'Cuidados en casa después de un alta hospitalaria'],
+    'analiticas-a-domicilio-zaragoza': ['/blog/preparar-extraccion-sangre-en-casa', 'Cómo preparar una extracción de sangre en casa'],
+  };
+  const guide = guideLinks[service];
   return <WebsiteLayout><div style={{background:'var(--bg-color)',fontFamily:'var(--font-sans)',color:'var(--text-main)'}}>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
     <section className="section" style={{background:'var(--secondary)'}}>
       <div className="container">
-        <nav aria-label="Ruta de navegación" style={{marginBottom:'1.5rem'}}><Link href="/" style={{color:'var(--text-main)'}}>Inicio</Link> / Servicios</nav>
+        <nav aria-label="Ruta de navegación" style={{marginBottom:'1.5rem'}}><Link href="/" style={{color:'var(--text-main)'}}>Inicio</Link> / <Link href="/#services" style={{color:'var(--text-main)'}}>Servicios</Link></nav>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,340px),1fr))',gap:'2rem',alignItems:'center'}}>
           {(isWound || isCaregiver) && image && <img src={image} alt={item.title} style={{width:'100%',maxHeight:340,objectFit:'cover',borderRadius:24}} />}
           <div><h1 style={{fontSize:'clamp(2rem,4.5vw,3.2rem)',marginBottom:'1rem'}}>{isVisitGuide ? visitGuideTitle : item.title}</h1>
@@ -72,7 +106,7 @@ export default async function ServicePage({params}) {
       {isVisitGuide && <section style={card} aria-labelledby="pasos-visita"><h2 id="pasos-visita">Cómo reservar, paso a paso</h2><ol style={{paddingLeft:'1.5rem',marginTop:12}}><li>Escríbenos por WhatsApp o llámanos. Cuéntanos qué cuidado necesitas y en qué barrio de Zaragoza estás.</li><li>Si tienes un informe de alta o una pauta médica, tenlos a mano para la visita.</li><li>Te confirmamos la disponibilidad, el precio y la hora antes de la visita.</li></ol></section>}
       <div style={card}><h2>Precio y disponibilidad</h2>{isCaregiver ? <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,240px),1fr))',gap:16,margin:'16px 0'}}><div style={{background:'#eff5f1',padding:20,borderRadius:16}}><h3>Acompañamiento hospitalario</h3><p style={{marginTop:12}}>Turno diurno</p><h2>12 €/hora</h2><p style={{marginTop:12}}>Turno nocturno</p><h2>13 €/hora</h2></div><div style={{background:'#eff5f1',padding:20,borderRadius:16}}><h3>Cuidadoras a domicilio</h3><p style={{marginTop:12}}>Turno diurno</p><h2>14 €/hora</h2><p style={{marginTop:12}}>Turno nocturno</p><h2>15 €/hora</h2></div></div> : <p style={{fontSize:'1.2rem',fontWeight:600,margin:'12px 0'}}>{price}</p>}<p>{isCaregiver ? "Servicio personalizado, previa consulta de disponibilidad." : "Confirmamos el presupuesto antes de la visita, según la intervención necesaria."}</p><p style={{marginTop:12}}><Link href="/#rates" style={{color:'var(--text-main)'}}>Consultar tarifas y bonos vigentes</Link></p><a className="btn" style={{...action,marginTop:20}} href={wa}>{isCaregiver ? 'Consultar disponibilidad por WhatsApp' : 'Consultar disponibilidad'}</a></div>
       <div style={card}><h2>Preguntas frecuentes</h2><h3 style={{marginTop:20}}>{item.q}</h3><p style={{marginTop:8}}>{item.a}</p>{isWound && <><h3 style={{marginTop:20}}>¿Hacéis curas después de un alta hospitalaria?</h3><p style={{marginTop:8}}>Sí, valoramos heridas tras el alta y hacemos seguimiento según las indicaciones de tu equipo sanitario. Ten a mano el informe y la pauta de curas para la visita.</p></>}{isOstomy && <><h3 style={{marginTop:20}}>¿Qué material necesito para una visita de ostomías?</h3><p style={{marginTop:8}}>Prepara los dispositivos y accesorios que usas habitualmente. Si no sabes qué material tienes o qué falta, coméntanoslo al pedir la cita.</p></>}<h3 style={{marginTop:20}}>¿Atendéis urgencias?</h3><p style={{marginTop:8}}>No somos un servicio de emergencias. Ante una emergencia sanitaria llama al 112.</p></div>
-      <div style={card}><h2>Otros servicios de enfermería en Zaragoza</h2><ul style={{listStyle:'none',display:'grid',gap:12,marginTop:20}}>{services.filter(s=>s.slug!==item.slug).map(s=><li key={s.slug}><Link style={{color:'var(--text-main)',display:'block',padding:'8px 0'}} href={'/'+s.slug}>{s.title}</Link></li>)}</ul></div>
+      <div style={card}><h2>Otros servicios de enfermería en Zaragoza</h2><ul style={{listStyle:'none',display:'grid',gap:12,marginTop:20}}>{services.filter(s=>s.slug!==item.slug).map(s=><li key={s.slug}><Link style={{color:'var(--text-main)',display:'block',padding:'8px 0'}} href={'/'+s.slug}>{s.title}</Link></li>)}</ul>{guide && <p style={{marginTop:16}}>Guía relacionada: <Link href={guide[0]} style={{color:'var(--text-main)'}}>{guide[1]}</Link></p>}</div>
     </div></section>
   </div></WebsiteLayout>;
 }

@@ -4,6 +4,7 @@ import path from 'path';
 import { blogPosts as fallbackPosts } from '../../../data/blogPosts';
 import { client } from '../../../sanity/client';
 import { urlFor } from '../../../sanity/image';
+import { absoluteUrl, BUSINESS_NAME } from '../../../lib/site-seo';
 
 function getLocalBlogs() {
   try {
@@ -15,10 +16,13 @@ function getLocalBlogs() {
   }
 }
 
+const blogTitle = 'Blog de enfermería a domicilio en Zaragoza';
+const blogDescription = 'Guías de enfermería sobre cuidados en casa, preparación de analíticas y seguimiento tras el alta hospitalaria en Zaragoza.';
 export const metadata = {
-  title: 'Blog y Artículos | Enfermera en tu Casa',
-  description: 'Descubre consejos, guías y noticias sobre el cuidado de la salud en el hogar.',
-  alternates: { canonical: 'https://enfermeraentucasa.es/blog' },
+  title: blogTitle,
+  description: blogDescription,
+  alternates: { canonical: absoluteUrl('/blog') },
+  openGraph: {title: blogTitle, description: blogDescription, url: absoluteUrl('/blog'), locale: 'es_ES', type: 'website', siteName: BUSINESS_NAME, images: [absoluteUrl('/assets/hero_bg.webp')]},
 };
 
 export default async function BlogListPage() {

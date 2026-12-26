@@ -1,7 +1,7 @@
 {
   "seo": {
     "metaTitle": "Enfermera a domicilio en Zaragoza | Enfermera en tu casa",
-    "metaDescription": "Enfermeras colegiadas a domicilio en Zaragoza. Curas de heridas, heparina, inyectables, analíticas y cuidados postoperatorios. Consulta disponibilidad.",
+    "metaDescription": "¿Buscas una enfermera particular a domicilio en Zaragoza? Enfermeras colegiadas para curas, inyecciones, analíticas, ostomías y cuidados postoperatorios.",
     "keywords": "enfermera a domicilio Zaragoza, enfermería en casa Zaragoza, inyectables a domicilio, curas de heridas Zaragoza, analíticas sangre a domicilio",
     "canonicalUrl": "https://enfermeraentucasa.es",
     "ogImage": "/assets/hero_bg.webp",
@@ -389,6 +389,8 @@
       "id": "5",
       "title": "Cuidados en casa después de un alta hospitalaria",
       "slug": "cuidados-en-casa-despues-alta-hospitalaria",
+      "seoTitle": "Cuidados en casa tras el alta hospitalaria en Zaragoza",
+      "seoDescription": "Qué preparar tras el alta hospitalaria y cómo organizar las curas y los cuidados de enfermería en casa en Zaragoza.",
       "description": "Qué preparar para organizar los cuidados de enfermería después de una intervención.",
       "image": "/assets/hero_bg.webp",
       "publishedAt": "2026-12-14",
@@ -428,6 +430,8 @@
       "id": "6",
       "title": "Cómo preparar una extracción de sangre en casa",
       "slug": "preparar-extraccion-sangre-en-casa",
+      "seoTitle": "Cómo preparar una extracción de sangre en casa | Zaragoza",
+      "seoDescription": "Guía para preparar una extracción de sangre en casa: solicitud de analítica, indicaciones del laboratorio y preparación del domicilio.",
       "description": "Información práctica para organizar una extracción de sangre en el domicilio.",
       "image": "/assets/sample.jpeg",
       "publishedAt": "2026-12-14",
@@ -467,6 +471,8 @@
       "id": "1",
       "title": "Beneficios de la enfermería a domicilio en Zaragoza",
       "slug": "beneficios-de-la-enfermer-a-a-domicilio-en-zaragoza",
+      "seoTitle": "Beneficios de la enfermería a domicilio en Zaragoza",
+      "seoDescription": "Conoce en qué consiste la enfermería a domicilio en Zaragoza, qué cuidados se pueden organizar en casa y cómo solicitar una visita.",
       "description": "La atención médica en el hogar proporciona un enfoque más humano, personalizado y seguro para los pacientes en Zaragoza. Descubre cómo la enfermería a domicilio mejora la salud y calidad de vida de personas mayores y convalecientes.",
       "image": "https://static.wixstatic.com/media/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png/v1/fill/w_1000,h_563,al_c,q_90,usm_0.66_1.00_0.01/a3b5c9_17d6da8e16c141008a1f36fbd7cdb1a7~mv2.png",
       "publishedAt": "2026-02-10",
@@ -482,7 +488,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La enfermería a domicilio consiste en la prestación de servicios sanitarios directamente en el hogar del paciente. Abarca desde cuidados esenciales como la administración de inyectables o realización de analíticas de sangre, hasta tratamientos complejos de curas de heridas y acompañamiento de enfermos crónicos."
+          "text": "La enfermería a domicilio consiste en la prestación de servicios sanitarios directamente en el hogar del paciente. Abarca desde cuidados esenciales como la [administración de inyectables](/inyecciones-a-domicilio-zaragoza) o realización de [analíticas de sangre](/analiticas-a-domicilio-zaragoza), hasta tratamientos complejos de [curas de heridas](/curas-a-domicilio-zaragoza) y acompañamiento de enfermos crónicos."
         },
         {
           "type": "quote",

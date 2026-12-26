@@ -13,26 +13,23 @@ function getSiteContent() {
 
 export default async function sitemap() {
   const content = getSiteContent();
-  const baseUrl = content?.seo?.canonicalUrl || 'https://enfermeraentucasa.es';
+  const baseUrl = (content?.seo?.canonicalUrl || 'https://enfermeraentucasa.es').replace(/\/+$/, '');
   const blogs = content?.blogs || [];
 
   // Static routes
   const staticRoutes = [
     {
       url: baseUrl,
-      lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 1.0,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,
     },
@@ -43,7 +40,7 @@ export default async function sitemap() {
     .filter(b => !b.noIndex) // Exclude noindex posts
     .map(post => ({
       url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: post.publishedAt ? new Date(post.publishedAt) : new Date(),
+      ...(post.updatedAt ? {lastModified: new Date(post.updatedAt)} : post.publishedAt ? {lastModified: new Date(post.publishedAt)} : {}),
       changeFrequency: 'monthly',
       priority: 0.7,
     }));

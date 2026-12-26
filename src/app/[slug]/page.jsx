@@ -1,5 +1,6 @@
 import LocalServicePage, { serviceMetadata } from '../../components/LocalServicePage';
 import { services } from '../../lib/local-services';
+import { contactMetadata } from '../../lib/site-seo';
 import { draftMode } from 'next/headers';
 import { getClient, client } from '../../sanity/client';
 import PageBuilder from '../../components/PageBuilder';
@@ -24,6 +25,7 @@ function getSiteContent() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   if (services.some(s => s.slug === slug)) return serviceMetadata({params: {service: slug}});
+  if (slug === 'contact') return contactMetadata;
   const siteContent = getSiteContent();
   const customPage = siteContent?.customPages?.find((p) => p.slug === slug);
 

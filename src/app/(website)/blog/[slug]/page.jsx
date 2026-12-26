@@ -7,6 +7,7 @@ import path from 'path';
 import PortableTextRenderer from '../../../../components/PortableTextRenderer';
 import SmartContentRenderer from '../../../../components/SmartContentRenderer';
 import { blogPosts as fallbackPosts } from '../../../../data/blogPosts';
+import { absoluteUrl, BUSINESS_ID, BUSINESS_NAME, jsonLdString } from '../../../../lib/site-seo';
 
 function getLocalBlogs() {
   try {
@@ -50,9 +51,11 @@ export async function generateMetadata({ params }) {
         description,
         url: canonical,
         type: 'article',
+        locale: 'es_ES',
+        siteName: BUSINESS_NAME,
         publishedTime: localPost.publishedAt,
         authors: [localPost.author || 'Laura Pueyo'],
-        images: localPost.image ? [localPost.image] : [],
+        images: typeof localPost.image === 'string' ? [absoluteUrl(localPost.image.startsWith('/') || localPost.image.startsWith('http') ? localPost.image : `/assets/${localPost.image}`)] : [],
       },
     };
   }
@@ -66,9 +69,12 @@ export async function generateMetadata({ params }) {
     return {
       title: `${post.title} | Enfermera en tu casa`,
       description: post.description,
+      alternates: {canonical: absoluteUrl(`/blog/${slug}`)},
       openGraph: {
         title: post.title,
         description: post.description,
+        url: absoluteUrl(`/blog/${slug}`),
+        locale: 'es_ES', siteName: BUSINESS_NAME, type: 'article',
         images: post.image && typeof post.image === 'object' ? [urlFor(post.image).width(1200).height(630).url()] : [],
       },
     };
@@ -149,22 +155,21 @@ export default async function BlogPostPage({ params }) {
   const baseUrl = globalSeo?.canonicalUrl || 'https://enfermeraentucasa.es';
 
   // Build JSON-LD Schema for this blog post
+  const authorName = post.author || 'Laura Pueyo';
+  const teamAuthor = authorName === 'Equipo de Enfermera en tu casa';
   const blogSchema = {
     '@context': 'https://schema.org',
     '@type': post.schemaType || 'BlogPosting',
-    headline: post.seoTitle || post.title,
+    headline: post.title,
     description: post.seoDescription || post.description || '',
-    image: imgUrl || '',
-    datePublished: post.publishedAt || '',
-    dateModified: post.publishedAt || '',
-    author: {
-      '@type': 'Person',
-      name: post.author || 'Laura Pueyo',
-    },
+    ...(imgUrl ? { image: absoluteUrl(imgUrl) } : {}),
+    ...(post.publishedAt ? { datePublished: post.publishedAt } : {}),
+    inLanguage: 'es-ES',
+    author: teamAuthor ? { '@type': 'Organization', '@id': BUSINESS_ID, name: authorName } : { '@type': 'Person', name: authorName },
     publisher: {
-      '@type': 'Organization',
-      name: globalSeo?.businessName || 'Enfermera en tu casa',
-      url: baseUrl,
+      '@type': 'Organization', '@id': BUSINESS_ID,
+      name: globalSeo?.businessName || BUSINESS_NAME,
+      url: baseUrl, logo: { '@type': 'ImageObject', url: absoluteUrl('/assets/logo.png') },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
@@ -178,7 +183,7 @@ export default async function BlogPostPage({ params }) {
       {/* JSON-LD Schema for Rich Results */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdString(blogSchema) }}
       />
       {/* Top Header Hero Banner */}
       <section style={{

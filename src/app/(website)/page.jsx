@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { services } from '../../lib/local-services';
+import { homeStructuredData, jsonLdString } from '../../lib/site-seo';
 import { draftMode } from 'next/headers';
 import fs from 'fs';
 import path from 'path';
@@ -155,51 +156,8 @@ export default async function Home() {
   const seo = siteContent?.seo || {};
   const settings = siteContent?.settings || {};
 
-  // Comprehensive MedicalBusiness & AI Search JSON-LD Structured Data Schema
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": ["MedicalBusiness", "LocalBusiness"],
-    "name": seo.businessName || settings.siteName || "Enfermera en tu casa",
-    "description": seo.metaDescription || "Atención de enfermería profesional a domicilio en Zaragoza",
-    "image": "https://enfermeraentucasa.es/assets/logo.png",
-    "@id": "https://enfermeraentucasa.es/#organization",
-    "url": seo.canonicalUrl || "https://enfermeraentucasa.es",
-    "telephone": settings.phone || "+34747009388",
-    "email": settings.email || "info@enfermeraentucasa.es",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": seo.addressLocality || "Zaragoza",
-      "addressRegion": seo.addressRegion || "Aragón",
-      "postalCode": seo.postalCode || "50001",
-      "addressCountry": "ES"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": Number(seo.latitude || 41.6504492),
-      "longitude": Number(seo.longitude || -0.8827468)
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-      "opens": "08:00",
-      "closes": "22:00"
-    },
-    "knowsAbout": [
-      "Enfermería a domicilio",
-      "Curas de heridas y úlceras por presión",
-      "Extracciones de sangre y analíticas a domicilio",
-      "Inyectables y administración de medicación",
-      "Control de constantes vitales",
-      "Cuidados del recién nacido",
-      "Sondas, drenajes y ostomías",
-      "Cuidados de personas mayores a domicilio en Zaragoza"
-    ],
-    "disambiguatingDescription": seo.aiSummary || "Servicio sanitario certificado de enfermería a domicilio en Zaragoza",
-    "sameAs": [
-      "https://share.google/jfi2BZwBHaDbi7EFt"
-    ]
-  };
+  // Service-area business: describe the area covered, not a purported clinic or map pin.
+  const jsonLd = homeStructuredData({ seo, settings });
 
   const defaultBlocks = [
     { _type: 'hero',     ...(siteContent?.homePage?.hero || siteContent?.hero || {}) },
@@ -216,7 +174,7 @@ export default async function Home() {
     const rest = defaultBlocks.slice(1);
     return (
       <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
         <MobileHome data={siteContent} blocks={defaultBlocks} />
         <div className="desktop-home">
         <DesktopIntro hero={heroBlock} settings={settings} />
@@ -240,7 +198,7 @@ export default async function Home() {
     const afterHero  = allBlocks.slice(heroIndex + 1);
     return (
       <>
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
         <MobileHome data={siteContent} blocks={allBlocks} />
         <div className="desktop-home">
         <PageBuilder blocks={beforeHero} />
@@ -255,7 +213,7 @@ export default async function Home() {
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <PageBuilder blocks={allBlocks} />
       <FeaturesBand items={siteContent?.homePage?.featuresBand} />
       <section className="section" style={{background:'#eff5f1'}}><div className="container"><h2 className="section-title">Servicios de enfermería a domicilio en Zaragoza</h2><ul style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,260px),1fr))',gap:'1rem',listStyle:'none',padding:0}}>{services.map(s => <li key={s.slug}><Link href={'/'+s.slug} style={{display:'block',padding:'1rem',background:'white',borderRadius:12,color:'#354b40'}}>{s.title}</Link></li>)}</ul></div></section>

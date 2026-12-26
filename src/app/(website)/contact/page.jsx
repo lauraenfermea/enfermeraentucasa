@@ -121,7 +121,7 @@ export default function ContactPage() {
               <Phone size={28} color="var(--primary)" />
             </div>
             <h3 style={{ fontSize: '1.4rem', fontWeight: '700', marginBottom: '0.75rem', color: '#2c3e40' }}>Llámanos</h3>
-            <p style={{ color: '#4a5f62', margin: 0, textAlign: 'center', fontSize: '1.05rem' }}>+34 641 63 57 05</p>
+            <p style={{ color: '#4a5f62', margin: 0, textAlign: 'center', fontSize: '1.05rem' }}>+34 747 009 388</p>
             <span style={{ fontSize: '0.9rem', color: 'var(--primary)', marginTop: '1rem', fontWeight: '600' }}>Llamar ahora →</span>
           </a>
         </div>
