@@ -15,7 +15,7 @@ export const services = [
     "description": "Valoración y seguimiento de heridas por enfermeras colegiadas.",
     "who": "Atendemos heridas quirúrgicas, lesiones cutáneas y úlceras por presión según valoración.",
     "care": "Valoración de la herida, selección de cuidados, seguimiento y educación para el autocuidado. Ten a mano el informe de alta o las indicaciones de curas y los apósitos que te hayan pautado.",
-    "price": "Curas sencillas desde 38 €; especializadas desde 50 €.",
+    "price": "Curas sencillas desde 38 €; especializadas desde 52 €.",
     "q": "¿Cada cuánto se realiza una cura?",
     "a": "La frecuencia depende de la herida, el apósito y su evolución."
   },
@@ -55,7 +55,7 @@ export const services = [
     "description": "Apoyo profesional para el cuidado del estoma y la piel periestomal.",
     "who": "Para personas con ostomía que necesitan ayuda con sus dispositivos o aprender a manejarlos.",
     "care": "Valoración, cambio de dispositivos y educación para favorecer la autonomía. Ten disponibles los dispositivos habituales y las indicaciones de tu equipo de ostomías.",
-    "price": "Desde 50 € según valoración.",
+    "price": "Desde 52 € según valoración.",
     "q": "¿Podéis ayudarme a aprender a cambiar la bolsa?",
     "a": "Sí, adaptamos la educación a las necesidades de cada paciente."
   },

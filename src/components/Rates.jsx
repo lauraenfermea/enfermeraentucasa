@@ -47,7 +47,7 @@ export default function Rates({
     },
     {
       title: 'Servicio Especializado',
-      price: 'Desde 50€',
+      price: 'Desde 52€',
       desc: 'Cuidados que requieren mayor complejidad técnica y seguimiento.',
       features: [
         'Cura de heridas complejas (úlceras)',
