@@ -23,7 +23,7 @@ function resolveImage(img, defaultImg = '') {
   return defaultImg ? (defaultImg.startsWith('/') || defaultImg.startsWith('http') ? defaultImg : `/assets/${defaultImg}`) : '';
 }
 
-export default function Services({ title, servicesList, backgroundColor, headingColor }) {
+export default function Services({ title, servicesList, backgroundColor, headingColor, sectionId = 'services' }) {
   const sectionTitle = title || 'Servicios';
   const services = servicesList || [
     {
@@ -109,7 +109,7 @@ export default function Services({ title, servicesList, backgroundColor, heading
   }
 
   return (
-    <section id="services" className="section" style={{ background: bgStyle }}>
+    <section id={sectionId} className="section" style={{ background: bgStyle }}>
       <div className="container">
         
         <div style={{ textAlign: 'left', marginBottom: '3rem' }}>

@@ -700,7 +700,7 @@ h1, h2, h3, h4 {
  .mobile-home .hero-reviews-link { justify-content:center; }
  .mobile-home .hero-actions .hero-btn { border-radius:999px; }
  .mh-section { padding:1.35rem 1rem; }
- .mh-section h2, .mobile-home #faq h2, .mobile-home #quienes-somos h2 { font-size:1.5rem!important; font-weight:650!important; line-height:1.2; margin:0 0 1rem!important; color:#263e34!important; }
+ .mh-section h2, .mobile-home #mobile-faq h2, .mobile-home #mobile-quienes-somos h2 { font-size:1.5rem!important; font-weight:650!important; line-height:1.2; margin:0 0 1rem!important; color:#263e34!important; }
  .mh-section p { font-size:.94rem; line-height:1.55; }
  .mh-grid,.mh-trust { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
  .mh-service { display:block; min-width:0; background:white; border:1px solid #e4e9e1; border-radius:14px; overflow:hidden; color:#263e34; text-decoration:none; font-size:.94rem; font-weight:600; }
@@ -730,12 +730,18 @@ h1, h2, h3, h4 {
  .mh-contact h2 { color:white!important; }
  .mh-contact .mh-button { background:white; color:#263e34; }
  .mh-contact .mh-outline { background:transparent; color:white; border:1px solid white; }
- .mobile-home #quienes-somos,.mobile-home #faq { padding:1.35rem 0!important; }
- .mobile-home #quienes-somos .container,.mobile-home #faq .container { padding:0 1rem!important; }
- .mobile-home #quienes-somos .container>div:nth-child(2) { grid-template-columns:minmax(0,1fr)!important; gap:1.2rem!important; }
- .mobile-home #quienes-somos .container>div:nth-child(2)>div:first-child { flex-wrap:nowrap!important; gap:1rem!important; }
- .mobile-home #quienes-somos .container>div:nth-child(2)>div:first-child>div { min-width:0; flex:1 1 0!important; }
- .mobile-home #quienes-somos .container>div:nth-child(2)>div:last-child>div { padding:1rem!important; gap:.75rem!important; }
- .mobile-home #faq button { padding:1rem!important; font-size:1rem!important; }
- .mobile-home #faq .container>div>div { border-radius:12px!important; }
+ .mobile-home #mobile-quienes-somos,.mobile-home #mobile-faq { padding:1.35rem 0!important; }
+ .mobile-home #mobile-quienes-somos .container,.mobile-home #mobile-faq .container { padding:0 1rem!important; }
+ .mobile-home #mobile-quienes-somos .container>div:nth-child(2) { grid-template-columns:minmax(0,1fr)!important; gap:1.2rem!important; }
+ .mobile-home #mobile-quienes-somos .container>div:nth-child(2)>div:first-child { flex-wrap:nowrap!important; gap:1rem!important; }
+ .mobile-home #mobile-quienes-somos .container>div:nth-child(2)>div:first-child>div { min-width:0; flex:1 1 0!important; }
+ .mobile-home #mobile-quienes-somos .container>div:nth-child(2)>div:last-child>div { padding:1rem!important; gap:.75rem!important; }
+ .mobile-home #mobile-faq button { padding:1rem!important; font-size:1rem!important; }
+ .mobile-home #mobile-faq .container>div>div { border-radius:12px!important; }
+}
+
+/* Keep responsive section navigation visible below the mobile header. */
+@media (max-width:768px) {
+  #mobile-services, #mobile-rates, #mobile-quienes-somos, #mobile-faq { scroll-margin-top: 85px; }
+  .app-header .mobile-nav-toggle { position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 70px); overflow-y: auto !important; }
 }

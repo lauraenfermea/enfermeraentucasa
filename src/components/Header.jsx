@@ -1,13 +1,76 @@
 "use client";
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
 import AnimatedButton from './AnimatedButton';
 import { urlFor } from '../sanity/image';
 
+const mobileAnchors = {
+  '#services': 'mobile-services',
+  '#rates': 'mobile-rates',
+  '#quienes-somos': 'mobile-quienes-somos',
+  '#faq': 'mobile-faq',
+};
+
 export default function Header({ settings }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
+  const menuButtonRef = useRef(null);
+
+  useEffect(() => {
+    const isMobile = () => window.matchMedia('(max-width: 768px)').matches;
+    let frame = 0;
+    const scrollToSection = () => {
+      if (!isMobile() || window.location.pathname !== '/') return;
+      const hash = window.location.hash;
+      const id = mobileAnchors[hash] || Object.values(mobileAnchors).find(value => '#' + value === hash);
+      if (!id) return;
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        document.getElementById(id)?.scrollIntoView({ block: 'start' });
+      });
+    };
+    const handleClick = (event) => {
+      if (!isMobile() || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!anchor || anchor.hasAttribute('download') || (anchor.target && anchor.target !== '_self')) return;
+      const url = new URL(anchor.href, window.location.href);
+      if (url.origin !== window.location.origin || url.pathname !== '/' || !mobileAnchors[url.hash]) return;
+      event.preventDefault();
+      setMobileMenuOpen(false);
+      if (window.location.pathname === '/' && window.location.search === url.search) {
+        if (window.location.hash !== url.hash) window.history.pushState(null, '', url.pathname + url.search + url.hash);
+        scrollToSection();
+      } else {
+        router.push(url.pathname + url.search + url.hash, { scroll: false });
+      }
+    };
+    document.addEventListener('click', handleClick, true);
+    window.addEventListener('hashchange', scrollToSection);
+    window.addEventListener('popstate', scrollToSection);
+    scrollToSection();
+    return () => {
+      cancelAnimationFrame(frame);
+      document.removeEventListener('click', handleClick, true);
+      window.removeEventListener('hashchange', scrollToSection);
+      window.removeEventListener('popstate', scrollToSection);
+    };
+  }, [pathname, router]);
+
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const handleEscape = (event) => {
+      if (event.key === 'Escape') {
+        setMobileMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', handleEscape);
+    return () => document.removeEventListener('keydown', handleEscape);
+  }, [mobileMenuOpen]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -135,7 +198,12 @@ export default function Header({ settings }) {
         {/* Mobile menu toggle */}
         <button 
           className="hide-desktop"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          ref={menuButtonRef}
+          type="button"
+          aria-label={mobileMenuOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={mobileMenuOpen}
+          aria-controls="mobile-navigation"
+          onClick={() => setMobileMenuOpen(open => !open)}
           style={{
             background: 'none', 
             border: 'none', 
@@ -177,8 +245,9 @@ export default function Header({ settings }) {
               borderBottom: '1px solid rgba(255,255,255,0.1)'
             }}
             className="mobile-nav-toggle"
+            id="mobile-navigation"
           >
-            <nav style={{ display: 'flex', flexDirection: 'column', padding: '1.5rem', gap: '1rem', alignItems: 'center' }}>
+            <nav aria-label="Menú principal" style={{ display: 'flex', flexDirection: 'column', padding: '1.5rem', gap: '1rem', alignItems: 'center' }}>
               {navLinks.map((item) => (
                 <Link
                   key={item.name}

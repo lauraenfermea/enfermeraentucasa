@@ -93,12 +93,12 @@ function MobileHome({ data, blocks }) {
   const hero = blocks.find(b => b._type === 'hero');
   return <div className="mobile-home">
     {hero && <PageBuilder blocks={[hero]} />}
-    <PageBuilder blocks={blocks.filter(b=>b._type === "services")}/>
+    <PageBuilder blocks={blocks.filter(b=>b._type === "services").map(b=>({...b, sectionId:"mobile-services"}))}/>
 
     <section className="mh-section"><div className="mh-trust">{[['icon-qualified-nurses.svg','Enfermeras colegiadas'],['icon-patient-safety.svg','Seguridad del paciente'],['icon-personal-care.svg','Asistencia personal'],['icon-emotional-support.svg','Con cita previa']].map(([icon,label])=><div key={label}><img src={'/assets/'+icon} alt=""/><span>{label}</span></div>)}</div></section>
     <section className="mh-section" id="mobile-rates"><h2>Tarifas y bonos</h2><p>Tarifas orientativas por intervención.</p><div className="mh-panel">{(data?.rates||[]).map(r=><details key={r.id}><summary><span>{r.title}</span><strong>{r.price}</strong></summary><p>{r.desc}</p><ul>{(r.features||[]).map(f=><li key={f}>{f}</li>)}</ul></details>)}</div><details className="mh-panel mh-bonos"><summary>Bonos de heparina</summary>{(data?.bonos||[]).map((b,i)=><div className="mh-bono" key={i}><span>{b.name}</span><strong>{b.price}/sesión · {b.total}</strong></div>)}<p>Consulta las condiciones antes de reservar.</p></details><a className="mh-button" href="https://wa.me/34747009388">Consultar presupuesto</a></section>
     <section className="mh-section"><h2>Lo que opinan nuestros pacientes</h2><div className="mh-reviews" tabIndex={0} aria-label="Reseñas, desliza para ver más">{reviews.map(r=><article key={r.id}><div className="mh-stars" aria-label={r.rating+' de 5 estrellas'}>{'★'.repeat(r.rating||0)}</div><p>{r.text}</p><strong>{r.name}</strong></article>)}</div><a className="mh-link" href="https://share.google/jfi2BZwBHaDbi7EFt">Ver opiniones en Google →</a></section>
-    <PageBuilder blocks={blocks.filter(b=>['team','faq'].includes(b._type))}/>
+    <PageBuilder blocks={blocks.filter(b=>['team','faq'].includes(b._type)).map(b=>({...b, sectionId:b._type==='team'?'mobile-quienes-somos':'mobile-faq'}))}/>
     <section className="mh-section"><div className="mh-contact"><h2>¿Necesitas atención de enfermería en tu domicilio?</h2><a className="mh-button" href="https://wa.me/34747009388">Escríbenos por WhatsApp</a><a className="mh-button mh-outline" href="tel:+34747009388">Llamar ahora</a></div></section>
     <MapSection {...(data?.homePage?.mapSection || {})}/>
   </div>;

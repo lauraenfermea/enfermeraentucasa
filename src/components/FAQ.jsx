@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-export default function FAQ({ title, faqsList, backgroundColor, headingColor }) {
+export default function FAQ({ title, faqsList, backgroundColor, headingColor, sectionId = 'faq' }) {
   const [openIndex, setOpenIndex] = useState(null);
 
   const toggleFaq = (index) => {
@@ -53,7 +53,7 @@ export default function FAQ({ title, faqsList, backgroundColor, headingColor }) 
   else if (backgroundColor === 'brand-primary') titleColor = 'white';
 
   return (
-    <section id="faq" style={{ padding: '6rem 0', backgroundColor: bgStyle }}>
+    <section id={sectionId} style={{ padding: '6rem 0', backgroundColor: bgStyle }}>
       <div className="container" style={{ maxWidth: '900px', margin: '0 auto', padding: '0 1.5rem' }}>
         <h2 style={{
           fontSize: 'clamp(2.5rem, 5vw, 3.5rem)',

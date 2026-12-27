@@ -23,7 +23,7 @@ function resolveImage(img, defaultImg = '') {
   return defaultImg ? (defaultImg.startsWith('/') || defaultImg.startsWith('http') ? defaultImg : `/assets/${defaultImg}`) : '';
 }
 
-export default function Team({ title, subtitle, teamMembers, bio, backgroundColor, headingColor }) {
+export default function Team({ title, subtitle, teamMembers, bio, backgroundColor, headingColor, sectionId = 'quienes-somos' }) {
   const titleText = title || '¿Quienes somos?';
   const subtitleText = subtitle || 'Sobre nosotras:';
   const members = teamMembers || [
@@ -70,7 +70,7 @@ export default function Team({ title, subtitle, teamMembers, bio, backgroundColo
   }
 
   return (
-    <section id="quienes-somos" style={{ backgroundColor: bgStyle, padding: '3rem 0' }}>
+    <section id={sectionId} style={{ backgroundColor: bgStyle, padding: '3rem 0' }}>
       <div className="container" style={{ maxWidth: '1152px', margin: '0 auto', padding: '0 1.5rem' }}>
         
         {/* Main Title */}
