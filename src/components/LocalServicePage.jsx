@@ -67,7 +67,7 @@ export default async function ServicePage({params}) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Inicio', item: absoluteUrl('/') },
-      { '@type': 'ListItem', position: 2, name: isVisitGuide ? visitGuideTitle : item.title, item: jsonLd.url },
+      { '@type': 'ListItem', position: 2, name: metadata.title, item: jsonLd.url },
     ],
   };
   const data = JSON.parse(fs.readFileSync(path.join(process.cwd(),'data','site-content.json'),'utf8'));
