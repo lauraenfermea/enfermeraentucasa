@@ -11,19 +11,19 @@ const visitGuideTitle = 'Cómo pedir una visita de enfermería a domicilio en Za
 const seoByService = {
   "enfermera-a-domicilio-zaragoza": {
     title: visitGuideTitle,
-    description: 'Si buscas una enfermera particular en Zaragoza, descubre cómo solicitar una visita a domicilio, qué preparar y cómo confirmar la cita.'
+    description: '¿Necesitas una enfermera privada en Zaragoza? Consulta cómo pedir cita a domicilio, qué datos facilitar y cómo confirmar el presupuesto antes de la visita.'
   },
   "analiticas-a-domicilio-zaragoza": {
     "title": "Analíticas y extracciones de sangre a domicilio en Zaragoza",
     "description": "Enfermeras colegiadas realizan extracciones de sangre a domicilio en Zaragoza y recogen las muestras según los requisitos de tu laboratorio. Pide cita."
   },
   "inyecciones-a-domicilio-zaragoza": {
-    "title": "Inyecciones a domicilio en Zaragoza | Enfermeras",
+    "title": "Inyecciones a domicilio en Zaragoza | Enfermeras colegiadas",
     "description": "Enfermeras colegiadas administran inyecciones intramusculares, subcutáneas e intravenosas a domicilio en Zaragoza, con prescripción médica. Pide cita."
   },
   'curas-a-domicilio-zaragoza': {
-    title: 'Curas de heridas y úlceras a domicilio en Zaragoza',
-    description: 'Curas de heridas quirúrgicas, crónicas y úlceras por presión a domicilio en Zaragoza. Valoración y seguimiento por enfermeras colegiadas, con cita previa.'
+    title: 'Curas a domicilio en Zaragoza | Heridas y úlceras',
+    description: 'Enfermeras colegiadas en Zaragoza para curas a domicilio de heridas quirúrgicas y úlceras por presión. Consulta tarifas y pide cita por teléfono o WhatsApp.'
   },
   'heparina-a-domicilio-zaragoza': {
     title: 'Administración de heparina a domicilio en Zaragoza',
@@ -42,7 +42,7 @@ const seoByService = {
     description: 'Organización semanal de la medicación en pastilleros a domicilio en Zaragoza, conforme a la prescripción vigente. Consulta disponibilidad.'
   },
   'cuidadoras-a-domicilio-zaragoza': {
-    title: 'Cuidadoras a domicilio y acompañamiento hospitalario en Zaragoza | Enfermera en tu casa',
+    title: 'Cuidadoras a domicilio y acompañamiento hospitalario en Zaragoza',
     description: 'Acompañamiento y asistencia personal no sanitaria a domicilio o durante ingresos hospitalarios en Zaragoza. Consulta disponibilidad.'
   }
 };
@@ -63,6 +63,13 @@ export default async function ServicePage({params}) {
   if (!item) notFound();
   const metadata = await serviceMetadata({params: {service}});
   const jsonLd = serviceStructuredData(item, metadata);
+  jsonLd.breadcrumb = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Inicio', item: absoluteUrl('/') },
+      { '@type': 'ListItem', position: 2, name: isVisitGuide ? visitGuideTitle : item.title, item: jsonLd.url },
+    ],
+  };
   const data = JSON.parse(fs.readFileSync(path.join(process.cwd(),'data','site-content.json'),'utf8'));
   const rates = data.rates || [];
   const basic = rates.find(r=>r.id==='basico')?.price || 'Consultar';
@@ -80,6 +87,9 @@ export default async function ServicePage({params}) {
   const card = {background:'var(--white)',borderRadius:24,padding:'clamp(1.25rem,4vw,2.5rem)',boxShadow:'0 10px 30px rgba(0,0,0,.04)'};
   const action = {minHeight:48,textAlign:'center',background:'#4A5F62',color:'white'};
   const guideLinks = {
+    'enfermera-a-domicilio-zaragoza': ['/blog/elegir-enfermera-particular-zaragoza', 'Cómo elegir una enfermera particular en Zaragoza'],
+    'heparina-a-domicilio-zaragoza': ['/blog/cuidados-en-casa-despues-alta-hospitalaria', 'Cómo organizar los cuidados en casa tras el alta'],
+    'inyecciones-a-domicilio-zaragoza': ['/blog/elegir-enfermera-particular-zaragoza', 'Qué comprobar antes de contratar una enfermera particular'],
     'curas-a-domicilio-zaragoza': ['/blog/cuidados-en-casa-despues-alta-hospitalaria', 'Cuidados en casa después de un alta hospitalaria'],
     'cuidados-postoperatorios-zaragoza': ['/blog/cuidados-en-casa-despues-alta-hospitalaria', 'Cuidados en casa después de un alta hospitalaria'],
     'analiticas-a-domicilio-zaragoza': ['/blog/preparar-extraccion-sangre-en-casa', 'Cómo preparar una extracción de sangre en casa'],
@@ -106,7 +116,7 @@ export default async function ServicePage({params}) {
       {isVisitGuide && <section style={card} aria-labelledby="pasos-visita"><h2 id="pasos-visita">Cómo reservar, paso a paso</h2><ol style={{paddingLeft:'1.5rem',marginTop:12}}><li>Escríbenos por WhatsApp o llámanos. Cuéntanos qué cuidado necesitas y en qué barrio de Zaragoza estás.</li><li>Si tienes un informe de alta o una pauta médica, tenlos a mano para la visita.</li><li>Te confirmamos la disponibilidad, el precio y la hora antes de la visita.</li></ol></section>}
       <div style={card}><h2>Precio y disponibilidad</h2>{isCaregiver ? <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,240px),1fr))',gap:16,margin:'16px 0'}}><div style={{background:'#eff5f1',padding:20,borderRadius:16}}><h3>Acompañamiento hospitalario</h3><p style={{marginTop:12}}>Turno diurno</p><h2>12 €/hora</h2><p style={{marginTop:12}}>Turno nocturno</p><h2>13 €/hora</h2></div><div style={{background:'#eff5f1',padding:20,borderRadius:16}}><h3>Cuidadoras a domicilio</h3><p style={{marginTop:12}}>Turno diurno</p><h2>14 €/hora</h2><p style={{marginTop:12}}>Turno nocturno</p><h2>15 €/hora</h2></div></div> : <p style={{fontSize:'1.2rem',fontWeight:600,margin:'12px 0'}}>{price}</p>}<p>{isCaregiver ? "Servicio personalizado, previa consulta de disponibilidad." : "Confirmamos el presupuesto antes de la visita, según la intervención necesaria."}</p><p style={{marginTop:12}}><Link href="/#rates" style={{color:'var(--text-main)'}}>Consultar tarifas y bonos vigentes</Link></p><a className="btn" style={{...action,marginTop:20}} href={wa}>{isCaregiver ? 'Consultar disponibilidad por WhatsApp' : 'Consultar disponibilidad'}</a></div>
       <div style={card}><h2>Preguntas frecuentes</h2><h3 style={{marginTop:20}}>{item.q}</h3><p style={{marginTop:8}}>{item.a}</p>{isWound && <><h3 style={{marginTop:20}}>¿Hacéis curas después de un alta hospitalaria?</h3><p style={{marginTop:8}}>Sí, valoramos heridas tras el alta y hacemos seguimiento según las indicaciones de tu equipo sanitario. Ten a mano el informe y la pauta de curas para la visita.</p></>}{isOstomy && <><h3 style={{marginTop:20}}>¿Qué material necesito para una visita de ostomías?</h3><p style={{marginTop:8}}>Prepara los dispositivos y accesorios que usas habitualmente. Si no sabes qué material tienes o qué falta, coméntanoslo al pedir la cita.</p></>}<h3 style={{marginTop:20}}>¿Atendéis urgencias?</h3><p style={{marginTop:8}}>No somos un servicio de emergencias. Ante una emergencia sanitaria llama al 112.</p></div>
-      <div style={card}><h2>Otros servicios de enfermería en Zaragoza</h2><ul style={{listStyle:'none',display:'grid',gap:12,marginTop:20}}>{services.filter(s=>s.slug!==item.slug).map(s=><li key={s.slug}><Link style={{color:'var(--text-main)',display:'block',padding:'8px 0'}} href={'/'+s.slug}>{s.title}</Link></li>)}</ul>{guide && <p style={{marginTop:16}}>Guía relacionada: <Link href={guide[0]} style={{color:'var(--text-main)'}}>{guide[1]}</Link></p>}</div>
+      <div style={card}><h2>Otros servicios de enfermería en Zaragoza</h2><ul style={{listStyle:'none',display:'grid',gap:12,marginTop:20}}>{services.filter(s=>s.slug!==item.slug).map(s=><li key={s.slug}><Link style={{color:'var(--text-main)',display:'block',padding:'8px 0'}} href={'/'+s.slug}>{s.slug === 'enfermera-a-domicilio-zaragoza' ? visitGuideTitle : s.title}</Link></li>)}</ul>{guide && <p style={{marginTop:16}}>Guía relacionada: <Link href={guide[0]} style={{color:'var(--text-main)'}}>{guide[1]}</Link></p>}</div>
     </div></section>
   </div></WebsiteLayout>;
 }
