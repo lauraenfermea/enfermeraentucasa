@@ -44,8 +44,8 @@ export default defineConfig({
                   .documentId('settings')
                   .title('⚙️ Configuración Global')
                   .views([
-                    S.view.form().title('✏️ Editar'),
-                    S.view.component(IframePreview).title('👁️ Vista Previa')
+                    S.view.form().id('edit').title('✏️ Editar'),
+                    S.view.component(IframePreview).id('preview').title('👁️ Vista Previa')
                   ])
               ),
 
@@ -78,12 +78,12 @@ export default defineConfig({
       defaultDocumentNode: (S, { schemaType }) => {
         if (['page', 'post'].includes(schemaType)) {
           return S.document().views([
-            S.view.form().title('✏️ Editar'),
-            S.view.component(IframePreview).title('👁️ Vista Previa en Vivo')
+            S.view.form().id('edit').title('✏️ Editar'),
+            S.view.component(IframePreview).id('preview').title('👁️ Vista Previa en Vivo')
           ])
         }
         return S.document().views([
-          S.view.form().title('✏️ Editar'),
+          S.view.form().id('edit').title('✏️ Editar'),
         ])
       }
     }),
